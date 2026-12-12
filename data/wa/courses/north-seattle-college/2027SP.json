@@ -1,0 +1,23 @@
+[
+  {
+    "college_code": "north-seattle-college",
+    "term": "Spring 2027",
+    "course_prefix": "EET",
+    "course_number": "201",
+    "course_title": "Energy Generation and Conversion",
+    "credits": 5,
+    "crn": "32401",
+    "days": "MoWe",
+    "start_time": "11:00",
+    "end_time": "12:20",
+    "start_date": "2027-04-05",
+    "location": "NS - Ed - Gen Clrm - ED0843A 0843A",
+    "campus": "Main Campus",
+    "mode": "in-person",
+    "instructor": "Staff",
+    "seats_open": 20,
+    "seats_total": 20,
+    "prerequisite_text": null,
+    "prerequisite_courses": []
+  }
+]
