@@ -2,7 +2,7 @@
   "college_slug": "bladen",
   "catalog_year": "2026-2027",
   "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/",
-  "scraped_at": "2026-06-01T13:40:39.842Z",
+  "scraped_at": "2026-12-02T05:32:27.329Z",
   "programs": [
     {
       "title": "Agribusiness Technology A.A.S..",
@@ -227,23 +227,44 @@
       "matched_program_slug": null
     },
     {
-      "title": "Animal Husbandry Certificate",
+      "title": "Sustainable Farming Certificate",
       "credential": "certificate",
       "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/agricultural-and-natural-resources-technologies/agribusiness-technology/animal-husbandry-certificate",
-      "total_credits": 12,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/agricultural-and-natural-resources-technologies/agribusiness-technology/sustainable-farming-certificate",
+      "total_credits": 14,
       "gpa_minimum": 2,
       "description": null,
       "requirement_groups": [
         {
           "name": "Required Courses",
-          "credits_required": 12,
+          "credits_required": 14,
           "choose_n": null,
           "courses": [
             {
-              "prefix": "ANS",
-              "number": "110",
-              "title": "Animal Science",
+              "prefix": "AGR",
+              "number": "111",
+              "title": "Basic Farm Maintenance",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "AGR",
+              "number": "139",
+              "title": "Introduction to Sustainable Agriculture",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "AGR",
+              "number": "160",
+              "title": "Plant Science",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "AGR",
+              "number": "170",
+              "title": "Soil Science",
               "credits": 0,
               "or_alternatives": []
             },
@@ -251,20 +272,6 @@
               "prefix": "ANS",
               "number": "111",
               "title": "Sustainable Livestock Management",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ANS",
-              "number": "150",
-              "title": "Animal Health Management",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "AGR",
-              "number": "212",
-              "title": "Farm Business Management",
               "credits": 0,
               "or_alternatives": []
             }
@@ -419,138 +426,23 @@
       "matched_program_slug": null
     },
     {
-      "title": "Fruit and Vegetable Certificate",
+      "title": "Animal Husbandry Certificate",
       "credential": "certificate",
       "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/agricultural-and-natural-resources-technologies/agribusiness-technology/fruit-and-vegetable-certificate",
-      "total_credits": 13,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Required Courses",
-          "credits_required": 13,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "AGR",
-              "number": "140",
-              "title": "Agricultural Chemicals",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "AGR",
-              "number": "145",
-              "title": "Intro to Small Fruits",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "AGR",
-              "number": "263",
-              "title": "Vegetable Production",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "AGR",
-              "number": "266",
-              "title": "Organic Crop Production: Fall",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": null
-    },
-    {
-      "title": "Horticulture Production Certificate",
-      "credential": "certificate",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/agricultural-and-natural-resources-technologies/agribusiness-technology/horticulture-production-certificate",
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/agricultural-and-natural-resources-technologies/agribusiness-technology/animal-husbandry-certificate",
       "total_credits": 12,
       "gpa_minimum": 2,
       "description": null,
       "requirement_groups": [
         {
-          "name": "Requirements List",
+          "name": "Required Courses",
           "credits_required": 12,
           "choose_n": null,
           "courses": [
             {
-              "prefix": "AGR",
-              "number": "140",
-              "title": "Agricultural Chemicals",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "AGR",
-              "number": "160",
-              "title": "Plant Science",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "AGR",
-              "number": "170",
-              "title": "Soil Science",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "HOR",
-              "number": "235",
-              "title": "Greenhouse Production",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": null
-    },
-    {
-      "title": "Sustainable Farming Certificate",
-      "credential": "certificate",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/agricultural-and-natural-resources-technologies/agribusiness-technology/sustainable-farming-certificate",
-      "total_credits": 14,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Required Courses",
-          "credits_required": 14,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "AGR",
-              "number": "111",
-              "title": "Basic Farm Maintenance",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "AGR",
-              "number": "139",
-              "title": "Introduction to Sustainable Agriculture",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "AGR",
-              "number": "160",
-              "title": "Plant Science",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "AGR",
-              "number": "170",
-              "title": "Soil Science",
+              "prefix": "ANS",
+              "number": "110",
+              "title": "Animal Science",
               "credits": 0,
               "or_alternatives": []
             },
@@ -558,6 +450,20 @@
               "prefix": "ANS",
               "number": "111",
               "title": "Sustainable Livestock Management",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ANS",
+              "number": "150",
+              "title": "Animal Health Management",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "AGR",
+              "number": "212",
+              "title": "Farm Business Management",
               "credits": 0,
               "or_alternatives": []
             }
@@ -570,7 +476,7 @@
       "title": "Aviation Management A.A.S.",
       "credential": "AS",
       "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/business-technologies/aviation-management/aviation-management-a-a-s",
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/aviation/aviation-management/aviation-management-a-a-s",
       "total_credits": 66,
       "gpa_minimum": 2,
       "description": null,
@@ -831,288 +737,6 @@
       "matched_program_slug": "business-administration"
     },
     {
-      "title": "Management Certificate",
-      "credential": "certificate",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/agricultural-and-natural-resources-technologies/agribusiness-technology/management-certificate",
-      "total_credits": 12,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Required Courses",
-          "credits_required": 12,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "AGR",
-              "number": "212",
-              "title": "Farm Business Management",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "AGR",
-              "number": "213",
-              "title": "Agricultural Law & Finance",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "AGR",
-              "number": "214",
-              "title": "Agricultural Marketing",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ECO",
-              "number": "251",
-              "title": "Principles of Microeconomics",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": "business-administration"
-    },
-    {
-      "title": "Bookkeeping Certificate",
-      "credential": "certificate",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/business-technologies/aviation-management/bookkeeping-certificate",
-      "total_credits": 12,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Required Courses",
-          "credits_required": 12,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "BUS",
-              "number": "121",
-              "title": "Business Math",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ACC",
-              "number": "120",
-              "title": "Principles of Financial Accounting",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "CTS",
-              "number": "130",
-              "title": "Spreadsheet",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ACC",
-              "number": "150",
-              "title": "Accounting Software Applications",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": null
-    },
-    {
-      "title": "Management Certificate",
-      "credential": "certificate",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/business-technologies/aviation-management/management-certificate",
-      "total_credits": 16,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Required Courses",
-          "credits_required": 16,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "BUS",
-              "number": "115",
-              "title": "Business Law I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ACC",
-              "number": "120",
-              "title": "Principles of Financial Accounting",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "BUS",
-              "number": "137",
-              "title": "Principles of Management",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ECO",
-              "number": "251",
-              "title": "Principles of Microeconomics",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": "business-administration"
-    },
-    {
-      "title": "Marketing Certificate",
-      "credential": "certificate",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/business-technologies/aviation-management/marketing-certificate",
-      "total_credits": 12,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Required Courses",
-          "credits_required": 12,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "BUS",
-              "number": "110",
-              "title": "Introduction to Business",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "CSV",
-              "number": "110",
-              "title": "Intro to Customer Service",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MKT",
-              "number": "120",
-              "title": "Principles of Marketing",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MKT",
-              "number": "123",
-              "title": "Fundamentals of Selling",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": "business-administration"
-    },
-    {
-      "title": "Human Resources Certificate",
-      "credential": "certificate",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/business-technologies/aviation-management/human-resources-certificate",
-      "total_credits": 12,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Required Courses",
-          "credits_required": 12,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "BUS",
-              "number": "110",
-              "title": "Introduction to Business",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "BUS",
-              "number": "137",
-              "title": "Principles of Management",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "BUS",
-              "number": "153",
-              "title": "Human Resource Management",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "CSV",
-              "number": "110",
-              "title": "Intro to Customer Service",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": null
-    },
-    {
-      "title": "Small Business Certificate",
-      "credential": "certificate",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/business-technologies/aviation-management/small-business-certificate",
-      "total_credits": 12,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Required Courses",
-          "credits_required": 12,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "ACC",
-              "number": "120",
-              "title": "Principles of Financial Accounting",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ACC",
-              "number": "150",
-              "title": "Accounting Software Applications",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "BUS",
-              "number": "230",
-              "title": "Small Business Management",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MKT",
-              "number": "120",
-              "title": "Principles of Marketing",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": "business-administration"
-    },
-    {
       "title": "Business Administration - Public Administration Diploma",
       "credential": "diploma",
       "program_code": null,
@@ -1312,6 +936,13 @@
               "title": "Transfer and Career Success",
               "credits": 0,
               "or_alternatives": []
+            },
+            {
+              "prefix": "PTE",
+              "number": "119A",
+              "title": "Pathway to Employment - Business",
+              "credits": 0,
+              "or_alternatives": []
             }
           ]
         },
@@ -1459,6 +1090,147 @@
       "matched_program_slug": "business-administration"
     },
     {
+      "title": "Horticulture Production Certificate",
+      "credential": "certificate",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/agricultural-and-natural-resources-technologies/agribusiness-technology/horticulture-production-certificate",
+      "total_credits": 12,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "Requirements List",
+          "credits_required": 12,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "AGR",
+              "number": "140",
+              "title": "Agricultural Chemicals",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "AGR",
+              "number": "160",
+              "title": "Plant Science",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "AGR",
+              "number": "170",
+              "title": "Soil Science",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "HOR",
+              "number": "235",
+              "title": "Greenhouse Production",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": null
+    },
+    {
+      "title": "Management Certificate",
+      "credential": "certificate",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/agricultural-and-natural-resources-technologies/agribusiness-technology/management-certificate",
+      "total_credits": 12,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "Required Courses",
+          "credits_required": 12,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "AGR",
+              "number": "212",
+              "title": "Farm Business Management",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "AGR",
+              "number": "213",
+              "title": "Agricultural Law & Finance",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "AGR",
+              "number": "214",
+              "title": "Agricultural Marketing",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ECO",
+              "number": "251",
+              "title": "Principles of Microeconomics",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": "business-administration"
+    },
+    {
+      "title": "Fruit and Vegetable Certificate",
+      "credential": "certificate",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/agricultural-and-natural-resources-technologies/agribusiness-technology/fruit-and-vegetable-certificate",
+      "total_credits": 13,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "Required Courses",
+          "credits_required": 13,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "AGR",
+              "number": "140",
+              "title": "Agricultural Chemicals",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "AGR",
+              "number": "145",
+              "title": "Intro to Small Fruits",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "AGR",
+              "number": "263",
+              "title": "Vegetable Production",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "AGR",
+              "number": "266",
+              "title": "Organic Crop Production: Fall",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": null
+    },
+    {
       "title": "Public Administration Certificate",
       "credential": "certificate",
       "program_code": null,
@@ -1513,53 +1285,6 @@
       "matched_program_slug": null
     },
     {
-      "title": "Bookkeeping Certificate",
-      "credential": "certificate",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/business-technologies/business-administration/bookkeeping-certificate",
-      "total_credits": 12,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Required Courses",
-          "credits_required": 12,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "BUS",
-              "number": "121",
-              "title": "Business Math",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ACC",
-              "number": "120",
-              "title": "Principles of Financial Accounting",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "CTS",
-              "number": "130",
-              "title": "Spreadsheet",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ACC",
-              "number": "150",
-              "title": "Accounting Software Applications",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": null
-    },
-    {
       "title": "Business Administration A.A.S.",
       "credential": "AS",
       "program_code": null,
@@ -1584,6 +1309,13 @@
               "prefix": "ACA",
               "number": "122",
               "title": "Transfer and Career Success",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PTE",
+              "number": "119A",
+              "title": "Pathway to Employment - Business",
               "credits": 0,
               "or_alternatives": []
             },
@@ -1775,6 +1507,53 @@
       "matched_program_slug": "business-administration"
     },
     {
+      "title": "Bookkeeping Certificate",
+      "credential": "certificate",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/business-technologies/business-administration/bookkeeping-certificate",
+      "total_credits": 12,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "Required Courses",
+          "credits_required": 12,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "BUS",
+              "number": "121",
+              "title": "Business Math",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ACC",
+              "number": "120",
+              "title": "Principles of Financial Accounting",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "CTS",
+              "number": "130",
+              "title": "Spreadsheet",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ACC",
+              "number": "150",
+              "title": "Accounting Software Applications",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": null
+    },
+    {
       "title": "Business Administration Diploma",
       "credential": "diploma",
       "program_code": null,
@@ -1892,100 +1671,6 @@
       "matched_program_slug": "business-administration"
     },
     {
-      "title": "Human Resources Certificate",
-      "credential": "certificate",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/business-technologies/business-administration/human-resources-certificate",
-      "total_credits": 12,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Required Courses",
-          "credits_required": 12,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "BUS",
-              "number": "110",
-              "title": "Introduction to Business",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "BUS",
-              "number": "137",
-              "title": "Principles of Management",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "BUS",
-              "number": "153",
-              "title": "Human Resource Management",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "CSV",
-              "number": "110",
-              "title": "Intro to Customer Service",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": null
-    },
-    {
-      "title": "Small Business Certificate",
-      "credential": "certificate",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/business-technologies/business-administration/small-business-certificate",
-      "total_credits": 12,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Required Courses",
-          "credits_required": 12,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "ACC",
-              "number": "120",
-              "title": "Principles of Financial Accounting",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ACC",
-              "number": "150",
-              "title": "Accounting Software Applications",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "BUS",
-              "number": "230",
-              "title": "Small Business Management",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MKT",
-              "number": "120",
-              "title": "Principles of Marketing",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": "business-administration"
-    },
-    {
       "title": "Management Certificate",
       "credential": "certificate",
       "program_code": null,
@@ -2078,6 +1763,53 @@
         }
       ],
       "matched_program_slug": "business-administration"
+    },
+    {
+      "title": "Human Resources Certificate",
+      "credential": "certificate",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/business-technologies/business-administration/human-resources-certificate",
+      "total_credits": 12,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "Required Courses",
+          "credits_required": 12,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "BUS",
+              "number": "110",
+              "title": "Introduction to Business",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "BUS",
+              "number": "137",
+              "title": "Principles of Management",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "BUS",
+              "number": "153",
+              "title": "Human Resource Management",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "CSV",
+              "number": "110",
+              "title": "Intro to Customer Service",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": null
     },
     {
       "title": "Hospitality Management A.A.S.",
@@ -2186,6 +1918,53 @@
         }
       ],
       "matched_program_slug": null
+    },
+    {
+      "title": "Small Business Certificate",
+      "credential": "certificate",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/business-technologies/business-administration/small-business-certificate",
+      "total_credits": 12,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "Required Courses",
+          "credits_required": 12,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "ACC",
+              "number": "120",
+              "title": "Principles of Financial Accounting",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ACC",
+              "number": "150",
+              "title": "Accounting Software Applications",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "BUS",
+              "number": "230",
+              "title": "Small Business Management",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "MKT",
+              "number": "120",
+              "title": "Principles of Marketing",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": "business-administration"
     },
     {
       "title": "Computer Programming and Development A.A.S.",
@@ -3793,81 +3572,6 @@
       "matched_program_slug": null
     },
     {
-      "title": "Medical Office Administration Certificate",
-      "credential": "certificate",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/business-technologies/medical-office-administration/medical-office-administration-certificate",
-      "total_credits": 18,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Required Courses",
-          "credits_required": 18,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "OST",
-              "number": "148",
-              "title": "Medical Insurance and Billing",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MED",
-              "number": "121",
-              "title": "Medical Terminology I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "OST",
-              "number": "141",
-              "title": "Medical Office Terms I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MED",
-              "number": "122",
-              "title": "Medical Terminology II",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "OST",
-              "number": "142",
-              "title": "Medical Office Terms II",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "OST",
-              "number": "136",
-              "title": "Word Processing",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "OST",
-              "number": "164",
-              "title": "Office Editing",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "OST",
-              "number": "184",
-              "title": "Records Management",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": null
-    },
-    {
       "title": "Medical Office Administration A.A.S.",
       "credential": "AS",
       "program_code": null,
@@ -4221,19 +3925,26 @@
       "matched_program_slug": null
     },
     {
-      "title": "Medical Office Coding Certificate",
+      "title": "Medical Office Administration Certificate",
       "credential": "certificate",
       "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/business-technologies/medical-office-administration/medical-office-coding-certificate",
-      "total_credits": 15,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/business-technologies/medical-office-administration/medical-office-administration-certificate",
+      "total_credits": 18,
       "gpa_minimum": 2,
       "description": null,
       "requirement_groups": [
         {
           "name": "Required Courses",
-          "credits_required": 15,
+          "credits_required": 18,
           "choose_n": null,
           "courses": [
+            {
+              "prefix": "OST",
+              "number": "148",
+              "title": "Medical Insurance and Billing",
+              "credits": 0,
+              "or_alternatives": []
+            },
             {
               "prefix": "MED",
               "number": "121",
@@ -4249,30 +3960,37 @@
               "or_alternatives": []
             },
             {
-              "prefix": "OST",
-              "number": "148",
-              "title": "Medical Insurance and Billing",
+              "prefix": "MED",
+              "number": "122",
+              "title": "Medical Terminology II",
               "credits": 0,
               "or_alternatives": []
             },
             {
               "prefix": "OST",
-              "number": "247",
-              "title": "Procedure Coding",
+              "number": "142",
+              "title": "Medical Office Terms II",
               "credits": 0,
               "or_alternatives": []
             },
             {
               "prefix": "OST",
-              "number": "248",
-              "title": "Diagnostic Coding",
+              "number": "136",
+              "title": "Word Processing",
               "credits": 0,
               "or_alternatives": []
             },
             {
               "prefix": "OST",
-              "number": "249",
-              "title": "Medical Coding Certification Preparation",
+              "number": "164",
+              "title": "Office Editing",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "OST",
+              "number": "184",
+              "title": "Records Management",
               "credits": 0,
               "or_alternatives": []
             }
@@ -4348,6 +4066,67 @@
               "prefix": "OST",
               "number": "286",
               "title": "Professional Development",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": null
+    },
+    {
+      "title": "Medical Office Coding Certificate",
+      "credential": "certificate",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/business-technologies/medical-office-administration/medical-office-coding-certificate",
+      "total_credits": 15,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "Required Courses",
+          "credits_required": 15,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "MED",
+              "number": "121",
+              "title": "Medical Terminology I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "OST",
+              "number": "141",
+              "title": "Medical Office Terms I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "OST",
+              "number": "148",
+              "title": "Medical Insurance and Billing",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "OST",
+              "number": "247",
+              "title": "Procedure Coding",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "OST",
+              "number": "248",
+              "title": "Diagnostic Coding",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "OST",
+              "number": "249",
+              "title": "Medical Coding Certification Preparation",
               "credits": 0,
               "or_alternatives": []
             }
@@ -4479,6 +4258,60 @@
       "matched_program_slug": null
     },
     {
+      "title": "Microsoft Office Applications Certificate",
+      "credential": "certificate",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/business-technologies/office-management/microsoft-office-applications-certificate",
+      "total_credits": 12,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "Required Courses",
+          "credits_required": 12,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "CIS",
+              "number": "110",
+              "title": "Introduction to Computers",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "CTS",
+              "number": "130",
+              "title": "Spreadsheet",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "DBA",
+              "number": "110",
+              "title": "Database Concepts",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "OST",
+              "number": "136",
+              "title": "Word Processing",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "OST",
+              "number": "137",
+              "title": "Office Applications I",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": null
+    },
+    {
       "title": "Customer Service Certificate",
       "credential": "certificate",
       "program_code": null,
@@ -4526,10 +4359,10 @@
       "matched_program_slug": null
     },
     {
-      "title": "Law Office Receptionist Certificate",
+      "title": "Office Finance Certificate",
       "credential": "certificate",
       "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/business-technologies/office-management/law-office-receptionist-certificate",
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/business-technologies/office-management/office-finance-certificate",
       "total_credits": 12,
       "gpa_minimum": 2,
       "description": null,
@@ -4540,30 +4373,30 @@
           "choose_n": null,
           "courses": [
             {
+              "prefix": "ACC",
+              "number": "120",
+              "title": "Principles of Financial Accounting",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ACC",
+              "number": "150",
+              "title": "Accounting Software Applications",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
               "prefix": "BUS",
-              "number": "115",
-              "title": "Business Law I",
+              "number": "121",
+              "title": "Business Math",
               "credits": 0,
               "or_alternatives": []
             },
             {
-              "prefix": "CSV",
-              "number": "110",
-              "title": "Intro to Customer Service",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "OST",
-              "number": "134",
-              "title": "Text Entry & Formatting",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "OST",
-              "number": "286",
-              "title": "Professional Development",
+              "prefix": "CTS",
+              "number": "130",
+              "title": "Spreadsheet",
               "credits": 0,
               "or_alternatives": []
             }
@@ -4597,6 +4430,13 @@
               "prefix": "ACA",
               "number": "122",
               "title": "Transfer and Career Success",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PTE",
+              "number": "119A",
+              "title": "Pathway to Employment - Business",
               "credits": 0,
               "or_alternatives": []
             },
@@ -4984,6 +4824,53 @@
       "matched_program_slug": "business-administration"
     },
     {
+      "title": "Law Office Receptionist Certificate",
+      "credential": "certificate",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/business-technologies/office-management/law-office-receptionist-certificate",
+      "total_credits": 12,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "Required Courses",
+          "credits_required": 12,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "BUS",
+              "number": "115",
+              "title": "Business Law I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "CSV",
+              "number": "110",
+              "title": "Intro to Customer Service",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "OST",
+              "number": "134",
+              "title": "Text Entry & Formatting",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "OST",
+              "number": "286",
+              "title": "Professional Development",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": null
+    },
+    {
       "title": "Office Management Certificate",
       "credential": "certificate",
       "program_code": null,
@@ -5029,60 +4916,6 @@
         }
       ],
       "matched_program_slug": "business-administration"
-    },
-    {
-      "title": "Microsoft Office Applications Certificate",
-      "credential": "certificate",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/business-technologies/office-management/microsoft-office-applications-certificate",
-      "total_credits": 12,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Required Courses",
-          "credits_required": 12,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "CIS",
-              "number": "110",
-              "title": "Introduction to Computers",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "CTS",
-              "number": "130",
-              "title": "Spreadsheet",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "DBA",
-              "number": "110",
-              "title": "Database Concepts",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "OST",
-              "number": "136",
-              "title": "Word Processing",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "OST",
-              "number": "137",
-              "title": "Office Applications I",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": null
     },
     {
       "title": "Office Management Diploma",
@@ -5207,53 +5040,6 @@
         }
       ],
       "matched_program_slug": "business-administration"
-    },
-    {
-      "title": "Office Finance Certificate",
-      "credential": "certificate",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/business-technologies/office-management/office-finance-certificate",
-      "total_credits": 12,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Required Courses",
-          "credits_required": 12,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "ACC",
-              "number": "120",
-              "title": "Principles of Financial Accounting",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ACC",
-              "number": "150",
-              "title": "Accounting Software Applications",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "BUS",
-              "number": "121",
-              "title": "Business Math",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "CTS",
-              "number": "130",
-              "title": "Spreadsheet",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": null
     },
     {
       "title": "Office Receptionist Medical Intake Certificate",
@@ -5701,53 +5487,6 @@
       "matched_program_slug": null
     },
     {
-      "title": "Emergency Medical Science",
-      "credential": "other",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/career-and-college-promise/career-technical-pathways/emergency-medical-science",
-      "total_credits": null,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Degree Requirements",
-          "credits_required": null,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "EMS",
-              "number": "110",
-              "title": "EMT",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "EMS",
-              "number": "160",
-              "title": "Cardiology I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "OST",
-              "number": "141",
-              "title": "Medical Office Terms I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "OST",
-              "number": "142",
-              "title": "Medical Office Terms II",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": null
-    },
-    {
       "title": "Air Conditioning, Heating, and Refrigeration Technology",
       "credential": "other",
       "program_code": null,
@@ -5793,74 +5532,6 @@
               "prefix": "AHR",
               "number": "160",
               "title": "Refrigerant Certification",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": null
-    },
-    {
-      "title": "Industrial Systems Technology",
-      "credential": "other",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/career-and-college-promise/career-technical-pathways/industrial-systems-technology",
-      "total_credits": 14,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Fall Semester",
-          "credits_required": 6,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "AHR",
-              "number": "120",
-              "title": "HVACR Maintenance",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ELC",
-              "number": "113",
-              "title": "Residential Wiring",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "Spring Semester",
-          "credits_required": 8,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "BPR",
-              "number": "111",
-              "title": "Print Reading",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MNT",
-              "number": "150",
-              "title": "Basic Building Maintenance",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PLU",
-              "number": "111",
-              "title": "Intro to Basic Plumbing",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ISC",
-              "number": "112",
-              "title": "Industrial Safety",
               "credits": 0,
               "or_alternatives": []
             }
@@ -6013,6 +5684,121 @@
         }
       ],
       "matched_program_slug": "welding"
+    },
+    {
+      "title": "Industrial Systems Technology",
+      "credential": "other",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/career-and-college-promise/career-technical-pathways/industrial-systems-technology",
+      "total_credits": 14,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "Fall Semester",
+          "credits_required": 6,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "AHR",
+              "number": "120",
+              "title": "HVACR Maintenance",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ELC",
+              "number": "113",
+              "title": "Residential Wiring",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "Spring Semester",
+          "credits_required": 8,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "BPR",
+              "number": "111",
+              "title": "Print Reading",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "MNT",
+              "number": "150",
+              "title": "Basic Building Maintenance",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PLU",
+              "number": "111",
+              "title": "Intro to Basic Plumbing",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ISC",
+              "number": "112",
+              "title": "Industrial Safety",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": null
+    },
+    {
+      "title": "Emergency Medical Science",
+      "credential": "other",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/career-and-college-promise/career-technical-pathways/emergency-medical-science",
+      "total_credits": null,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "Degree Requirements",
+          "credits_required": null,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "EMS",
+              "number": "110",
+              "title": "EMT",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "EMS",
+              "number": "160",
+              "title": "Cardiology I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "OST",
+              "number": "141",
+              "title": "Medical Office Terms I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "OST",
+              "number": "142",
+              "title": "Medical Office Terms II",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": null
     },
     {
       "title": "Associate in Arts Pathway",
@@ -6277,6 +6063,228 @@
         }
       ],
       "matched_program_slug": null
+    },
+    {
+      "title": "Associate in Engineering Pathway",
+      "credential": "other",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/career-and-college-promise/college-transfer/associate-in-engineering-pathway",
+      "total_credits": null,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "The following two English composition courses are required: (6 SHC)",
+          "credits_required": null,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "ENG",
+              "number": "111",
+              "title": "Writing and Inquiry",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ENG",
+              "number": "112",
+              "title": "Writing and Research in the Disciplines",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "Select one course from the following: (3 SHC)",
+          "credits_required": null,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "ART",
+              "number": "111",
+              "title": "Art Appreciation",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ART",
+              "number": "114",
+              "title": "Art History Survey I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ART",
+              "number": "115",
+              "title": "Art History Survey II",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "COM",
+              "number": "231",
+              "title": "Public Speaking",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ENG",
+              "number": "231",
+              "title": "American Literature I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ENG",
+              "number": "232",
+              "title": "American Literature II",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ENG",
+              "number": "241",
+              "title": "British Literature I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ENG",
+              "number": "242",
+              "title": "British Literature II",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "MUS",
+              "number": "110",
+              "title": "Music Appreciation",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "MUS",
+              "number": "112",
+              "title": "Introduction to Jazz",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PHI",
+              "number": "240",
+              "title": "Introduction to Ethics",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "The following course is required: (3 SHC)",
+          "credits_required": null,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "ECO",
+              "number": "251",
+              "title": "Principles of Microeconomics",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "The following courses are required: (8 SHC)",
+          "credits_required": null,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "MAT",
+              "number": "271",
+              "title": "Calculus I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "MAT",
+              "number": "272",
+              "title": "Calculus II",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "Select two courses from the following: (8 SHC)",
+          "credits_required": null,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "CHM",
+              "number": "151",
+              "title": "General Chemistry I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PHY",
+              "number": "251",
+              "title": "General Physics I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PHY",
+              "number": "252",
+              "title": "General Physics II",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "Other Required Courses: (6 SHC)",
+          "credits_required": null,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "ACA",
+              "number": "122",
+              "title": "Transfer and Career Success",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "EGR",
+              "number": "150",
+              "title": "Intro to Engineering",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "DFT",
+              "number": "170",
+              "title": "Engineering Graphics",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "PREREQUISITE GENERAL EDUCATION COURSES: (0 - 8 SHC)",
+          "credits_required": null,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "MAT",
+              "number": "172",
+              "title": "Precalculus Trigonometry",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": "engineering"
     },
     {
       "title": "Associate in Arts Teacher Preparation Pathway",
@@ -6562,228 +6570,6 @@
         }
       ],
       "matched_program_slug": null
-    },
-    {
-      "title": "Associate in Engineering Pathway",
-      "credential": "other",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/career-and-college-promise/college-transfer/associate-in-engineering-pathway",
-      "total_credits": null,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "The following two English composition courses are required: (6 SHC)",
-          "credits_required": null,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "ENG",
-              "number": "111",
-              "title": "Writing and Inquiry",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ENG",
-              "number": "112",
-              "title": "Writing and Research in the Disciplines",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "Select one course from the following: (3 SHC)",
-          "credits_required": null,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "ART",
-              "number": "111",
-              "title": "Art Appreciation",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ART",
-              "number": "114",
-              "title": "Art History Survey I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ART",
-              "number": "115",
-              "title": "Art History Survey II",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "COM",
-              "number": "231",
-              "title": "Public Speaking",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ENG",
-              "number": "231",
-              "title": "American Literature I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ENG",
-              "number": "232",
-              "title": "American Literature II",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ENG",
-              "number": "241",
-              "title": "British Literature I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ENG",
-              "number": "242",
-              "title": "British Literature II",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MUS",
-              "number": "110",
-              "title": "Music Appreciation",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MUS",
-              "number": "112",
-              "title": "Introduction to Jazz",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PHI",
-              "number": "240",
-              "title": "Introduction to Ethics",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "The following course is required: (3 SHC)",
-          "credits_required": null,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "ECO",
-              "number": "251",
-              "title": "Principles of Microeconomics",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "The following courses are required: (8 SHC)",
-          "credits_required": null,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "MAT",
-              "number": "271",
-              "title": "Calculus I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MAT",
-              "number": "272",
-              "title": "Calculus II",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "Select two courses from the following: (8 SHC)",
-          "credits_required": null,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "CHM",
-              "number": "151",
-              "title": "General Chemistry I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PHY",
-              "number": "251",
-              "title": "General Physics I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PHY",
-              "number": "252",
-              "title": "General Physics II",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "Other Required Courses: (6 SHC)",
-          "credits_required": null,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "ACA",
-              "number": "122",
-              "title": "Transfer and Career Success",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "EGR",
-              "number": "150",
-              "title": "Intro to Engineering",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "DFT",
-              "number": "170",
-              "title": "Engineering Graphics",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "PREREQUISITE GENERAL EDUCATION COURSES: (0 - 8 SHC)",
-          "credits_required": null,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "MAT",
-              "number": "172",
-              "title": "Precalculus Trigonometry",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": "engineering"
     },
     {
       "title": "Associate in General Education Nursing Pathway",
@@ -7223,6 +7009,88 @@
       "matched_program_slug": null
     },
     {
+      "title": "Career and College Ready Pathway",
+      "credential": "other",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/career-and-college-promise/college-transfer/career-and-college-ready-pathway",
+      "total_credits": null,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "Fall",
+          "credits_required": null,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "ENG",
+              "number": "025",
+              "title": "College English Skills",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "MAT",
+              "number": "025",
+              "title": "Concepts of Essential Math/Stat",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "MAT",
+              "number": "035",
+              "title": "Concepts of Algebra",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "WBL",
+              "number": "110",
+              "title": "World of Work",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "Spring",
+          "credits_required": null,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "ENG",
+              "number": "111",
+              "title": "Writing and Inquiry",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "MAT",
+              "number": "110",
+              "title": "Mathematical Measurement and Literacy",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "MAT",
+              "number": "152",
+              "title": "Statistical Methods I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ACA",
+              "number": "122",
+              "title": "Transfer and Career Success",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": null
+    },
+    {
       "title": "Associate in Science Teacher Preparation Pathway",
       "credential": "other",
       "program_code": null,
@@ -7515,88 +7383,6 @@
       "matched_program_slug": null
     },
     {
-      "title": "Career and College Ready Pathway",
-      "credential": "other",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/career-and-college-promise/college-transfer/career-and-college-ready-pathway",
-      "total_credits": null,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Fall",
-          "credits_required": null,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "ENG",
-              "number": "025",
-              "title": "College English Skills",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MAT",
-              "number": "025",
-              "title": "Concepts of Essential Math/Stat",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MAT",
-              "number": "035",
-              "title": "Concepts of Algebra",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "WBL",
-              "number": "110",
-              "title": "World of Work",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "Spring",
-          "credits_required": null,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "ENG",
-              "number": "111",
-              "title": "Writing and Inquiry",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MAT",
-              "number": "110",
-              "title": "Mathematical Measurement and Literacy",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MAT",
-              "number": "152",
-              "title": "Statistical Methods I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ACA",
-              "number": "122",
-              "title": "Transfer and Career Success",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": null
-    },
-    {
       "title": "Associate in General Education Nursing",
       "credential": "AS",
       "program_code": null,
@@ -7712,6 +7498,553 @@
         }
       ],
       "matched_program_slug": "nursing"
+    },
+    {
+      "title": "College Transfer: Associate in Arts",
+      "credential": "AS",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/college-transfer-and-general-education/college-transfer-associate-in-arts/college-transfer-associate-in-arts",
+      "total_credits": 67,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "Fall Semester - 1st Year",
+          "credits_required": 14,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "ACA",
+              "number": "122",
+              "title": "Transfer and Career Success",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ENG",
+              "number": "111",
+              "title": "Writing and Inquiry",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "MAT",
+              "number": "152",
+              "title": "Statistical Methods I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "CIS",
+              "number": "110",
+              "title": "Introduction to Computers",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "Spring Semester - 1st Year",
+          "credits_required": 13,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "BIO",
+              "number": "111",
+              "title": "General Biology I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ENG",
+              "number": "112",
+              "title": "Writing and Research in the Disciplines",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "Summer Semester - 1st Year",
+          "credits_required": 6,
+          "choose_n": null,
+          "courses": []
+        },
+        {
+          "name": "Fall Semester - 2nd Year",
+          "credits_required": 12,
+          "choose_n": null,
+          "courses": []
+        },
+        {
+          "name": "Spring Semester - 2nd Year",
+          "credits_required": 12,
+          "choose_n": null,
+          "courses": []
+        },
+        {
+          "name": "Summer Semester - 2nd Year",
+          "credits_required": 6,
+          "choose_n": null,
+          "courses": []
+        },
+        {
+          "name": "II. Additional General Education Hours (14 SHC)",
+          "credits_required": null,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "ART",
+              "number": "111",
+              "title": "Art Appreciation",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ART",
+              "number": "114",
+              "title": "Art History Survey I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ART",
+              "number": "115",
+              "title": "Art History Survey II",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "BIO",
+              "number": "110",
+              "title": "Principles of Biology",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "BIO",
+              "number": "111",
+              "title": "General Biology I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "BIO",
+              "number": "112",
+              "title": "General Biology II",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "BIO",
+              "number": "120",
+              "title": "Introductory Botany",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "BIO",
+              "number": "130",
+              "title": "Introductory Zoology",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "CHM",
+              "number": "151",
+              "title": "General Chemistry I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "CHM",
+              "number": "152",
+              "title": "General Chemistry II",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "CIS",
+              "number": "115",
+              "title": "Introduction to Programming and Logic",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "COM",
+              "number": "110",
+              "title": "Introduction to Communication",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "COM",
+              "number": "120",
+              "title": "Intro to Interpersonal Communication",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "COM",
+              "number": "231",
+              "title": "Public Speaking",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ECO",
+              "number": "251",
+              "title": "Principles of Microeconomics",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ECO",
+              "number": "252",
+              "title": "Principles of Macroeconomics",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ENG",
+              "number": "114",
+              "title": "Professional Research & Reporting",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ENG",
+              "number": "231",
+              "title": "American Literature I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ENG",
+              "number": "232",
+              "title": "American Literature II",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ENG",
+              "number": "241",
+              "title": "British Literature I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ENG",
+              "number": "242",
+              "title": "British Literature II",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "HIS",
+              "number": "111",
+              "title": "World Civilizations I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "HIS",
+              "number": "112",
+              "title": "World Civilizations II",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "HIS",
+              "number": "131",
+              "title": "American History I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "HIS",
+              "number": "132",
+              "title": "American History II",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "HUM",
+              "number": "110",
+              "title": "Technology and Society",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "HUM",
+              "number": "115",
+              "title": "Critical Thinking",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "HUM",
+              "number": "122",
+              "title": "Southern Culture",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "HUM",
+              "number": "130",
+              "title": "Myth in Human Culture",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "HUM",
+              "number": "160",
+              "title": "Introduction to Film",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "MAT",
+              "number": "152",
+              "title": "Statistical Methods I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "MAT",
+              "number": "172",
+              "title": "Precalculus Trigonometry",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "MAT",
+              "number": "271",
+              "title": "Calculus I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "MAT",
+              "number": "272",
+              "title": "Calculus II",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "MAT",
+              "number": "273",
+              "title": "Calculus III",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "MUS",
+              "number": "110",
+              "title": "Music Appreciation",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "MUS",
+              "number": "112",
+              "title": "Introduction to Jazz",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PHI",
+              "number": "240",
+              "title": "Introduction to Ethics",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PHY",
+              "number": "110",
+              "title": "Conceptual Physics",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PHY",
+              "number": "110A",
+              "title": "Conceptual Physics Lab",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PHY",
+              "number": "151",
+              "title": "College Physics I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PHY",
+              "number": "152",
+              "title": "College Physics II",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PHY",
+              "number": "251",
+              "title": "General Physics I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PHY",
+              "number": "252",
+              "title": "General Physics II",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "POL",
+              "number": "110",
+              "title": "Introduction to Political Science",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "POL",
+              "number": "120",
+              "title": "American Government",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PSY",
+              "number": "150",
+              "title": "General Psychology",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PSY",
+              "number": "237",
+              "title": "Social Psychology",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PSY",
+              "number": "241",
+              "title": "Developmental Psychology",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PSY",
+              "number": "281",
+              "title": "Abnormal Psychology",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "REL",
+              "number": "110",
+              "title": "World Religions",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "REL",
+              "number": "211",
+              "title": "Introduction to Old Testament",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "REL",
+              "number": "212",
+              "title": "Introduction to New Testament",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "REL",
+              "number": "221",
+              "title": "Religion in America",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "SOC",
+              "number": "210",
+              "title": "Introduction to Sociology",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "SOC",
+              "number": "213",
+              "title": "Sociology of the Family",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "SOC",
+              "number": "220",
+              "title": "Social Problems",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "SOC",
+              "number": "225",
+              "title": "Social Diversity",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "SPA",
+              "number": "111",
+              "title": "Elementary Spanish I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "SPA",
+              "number": "112",
+              "title": "Elementary Spanish II",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "SPA",
+              "number": "211",
+              "title": "Intermediate Spanish I",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "III. Other Required Courses (4 SHC)",
+          "credits_required": 4,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "ACA",
+              "number": "122",
+              "title": "Transfer and Career Success",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "CIS",
+              "number": "110",
+              "title": "Introduction to Computers",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": null
     },
     {
       "title": "Associate in General Education",
@@ -8317,6 +8650,158 @@
       "matched_program_slug": null
     },
     {
+      "title": "Teacher Preparation A.S. Curriculum",
+      "credential": "AS",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/college-transfer-and-general-education/teacher-preparation-associate-in-science/teacher-preparation-a-s-curriculum",
+      "total_credits": 61,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "Fall Semester - 1st Year",
+          "credits_required": 15,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "ACA",
+              "number": "122",
+              "title": "Transfer and Career Success",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "COM",
+              "number": "231",
+              "title": "Public Speaking",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "EDU",
+              "number": "187",
+              "title": "Teaching and Learning for All*",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ENG",
+              "number": "111",
+              "title": "Writing and Inquiry",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "Spring Semester - 1st Year",
+          "credits_required": 16,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "ENG",
+              "number": "112",
+              "title": "Writing and Research in the Disciplines",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "EDU",
+              "number": "216",
+              "title": "Foundations of Education",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "MAT",
+              "number": "172",
+              "title": "Precalculus Trigonometry",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "Fall Semester - 2nd Year",
+          "credits_required": 16,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "EDU",
+              "number": "250",
+              "title": "Teacher Licensure Preparation",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "BIO",
+              "number": "111",
+              "title": "General Biology I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "CHM",
+              "number": "151",
+              "title": "General Chemistry I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PHY",
+              "number": "151",
+              "title": "College Physics I",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "Spring Semester - 2nd Year",
+          "credits_required": 14,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "BIO",
+              "number": "112",
+              "title": "General Biology II",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "CHM",
+              "number": "152",
+              "title": "General Chemistry II",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PHY",
+              "number": "152",
+              "title": "College Physics II",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "EDU",
+              "number": "279",
+              "title": "Literacy Development and Instruction",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "SOC",
+              "number": "225",
+              "title": "Social Diversity",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": null
+    },
+    {
       "title": "Engineering A.E.",
       "credential": "AS",
       "program_code": null,
@@ -8446,553 +8931,6 @@
         }
       ],
       "matched_program_slug": "engineering"
-    },
-    {
-      "title": "College Transfer: Associate in Arts",
-      "credential": "AS",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/college-transfer-and-general-education/college-transfer-associate-in-arts/college-transfer-associate-in-arts",
-      "total_credits": 67,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Fall Semester - 1st Year",
-          "credits_required": 14,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "ACA",
-              "number": "122",
-              "title": "Transfer and Career Success",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ENG",
-              "number": "111",
-              "title": "Writing and Inquiry",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MAT",
-              "number": "152",
-              "title": "Statistical Methods I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "CIS",
-              "number": "110",
-              "title": "Introduction to Computers",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "Spring Semester - 1st Year",
-          "credits_required": 13,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "BIO",
-              "number": "111",
-              "title": "General Biology I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ENG",
-              "number": "112",
-              "title": "Writing and Research in the Disciplines",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "Summer Semester - 1st Year",
-          "credits_required": 6,
-          "choose_n": null,
-          "courses": []
-        },
-        {
-          "name": "Fall Semester - 2nd Year",
-          "credits_required": 12,
-          "choose_n": null,
-          "courses": []
-        },
-        {
-          "name": "Spring Semester - 2nd Year",
-          "credits_required": 12,
-          "choose_n": null,
-          "courses": []
-        },
-        {
-          "name": "Summer Semester - 2nd Year",
-          "credits_required": 6,
-          "choose_n": null,
-          "courses": []
-        },
-        {
-          "name": "II. Additional General Education Hours (14 SHC)",
-          "credits_required": null,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "ART",
-              "number": "111",
-              "title": "Art Appreciation",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ART",
-              "number": "114",
-              "title": "Art History Survey I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ART",
-              "number": "115",
-              "title": "Art History Survey II",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "BIO",
-              "number": "110",
-              "title": "Principles of Biology",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "BIO",
-              "number": "111",
-              "title": "General Biology I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "BIO",
-              "number": "112",
-              "title": "General Biology II",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "BIO",
-              "number": "120",
-              "title": "Introductory Botany",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "BIO",
-              "number": "130",
-              "title": "Introductory Zoology",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "CHM",
-              "number": "151",
-              "title": "General Chemistry I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "CHM",
-              "number": "152",
-              "title": "General Chemistry II",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "CIS",
-              "number": "115",
-              "title": "Introduction to Programming and Logic",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "COM",
-              "number": "110",
-              "title": "Introduction to Communication",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "COM",
-              "number": "120",
-              "title": "Intro to Interpersonal Communication",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "COM",
-              "number": "231",
-              "title": "Public Speaking",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ECO",
-              "number": "251",
-              "title": "Principles of Microeconomics",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ECO",
-              "number": "252",
-              "title": "Principles of Macroeconomics",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ENG",
-              "number": "114",
-              "title": "Professional Research & Reporting",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ENG",
-              "number": "231",
-              "title": "American Literature I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ENG",
-              "number": "232",
-              "title": "American Literature II",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ENG",
-              "number": "241",
-              "title": "British Literature I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ENG",
-              "number": "242",
-              "title": "British Literature II",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "HIS",
-              "number": "111",
-              "title": "World Civilizations I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "HIS",
-              "number": "112",
-              "title": "World Civilizations II",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "HIS",
-              "number": "131",
-              "title": "American History I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "HIS",
-              "number": "132",
-              "title": "American History II",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "HUM",
-              "number": "110",
-              "title": "Technology and Society",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "HUM",
-              "number": "115",
-              "title": "Critical Thinking",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "HUM",
-              "number": "122",
-              "title": "Southern Culture",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "HUM",
-              "number": "130",
-              "title": "Myth in Human Culture",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "HUM",
-              "number": "160",
-              "title": "Introduction to Film",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MAT",
-              "number": "152",
-              "title": "Statistical Methods I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MAT",
-              "number": "172",
-              "title": "Precalculus Trigonometry",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MAT",
-              "number": "271",
-              "title": "Calculus I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MAT",
-              "number": "272",
-              "title": "Calculus II",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MAT",
-              "number": "273",
-              "title": "Calculus III",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MUS",
-              "number": "110",
-              "title": "Music Appreciation",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MUS",
-              "number": "112",
-              "title": "Introduction to Jazz",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PHI",
-              "number": "240",
-              "title": "Introduction to Ethics",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PHY",
-              "number": "110",
-              "title": "Conceptual Physics",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PHY",
-              "number": "110A",
-              "title": "Conceptual Physics Lab",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PHY",
-              "number": "151",
-              "title": "College Physics I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PHY",
-              "number": "152",
-              "title": "College Physics II",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PHY",
-              "number": "251",
-              "title": "General Physics I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PHY",
-              "number": "252",
-              "title": "General Physics II",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "POL",
-              "number": "110",
-              "title": "Introduction to Political Science",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "POL",
-              "number": "120",
-              "title": "American Government",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PSY",
-              "number": "150",
-              "title": "General Psychology",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PSY",
-              "number": "237",
-              "title": "Social Psychology",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PSY",
-              "number": "241",
-              "title": "Developmental Psychology",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PSY",
-              "number": "281",
-              "title": "Abnormal Psychology",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "REL",
-              "number": "110",
-              "title": "World Religions",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "REL",
-              "number": "211",
-              "title": "Introduction to Old Testament",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "REL",
-              "number": "212",
-              "title": "Introduction to New Testament",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "REL",
-              "number": "221",
-              "title": "Religion in America",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "SOC",
-              "number": "210",
-              "title": "Introduction to Sociology",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "SOC",
-              "number": "213",
-              "title": "Sociology of the Family",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "SOC",
-              "number": "220",
-              "title": "Social Problems",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "SOC",
-              "number": "225",
-              "title": "Social Diversity",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "SPA",
-              "number": "111",
-              "title": "Elementary Spanish I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "SPA",
-              "number": "112",
-              "title": "Elementary Spanish II",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "SPA",
-              "number": "211",
-              "title": "Intermediate Spanish I",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "III. Other Required Courses (4 SHC)",
-          "credits_required": 4,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "ACA",
-              "number": "122",
-              "title": "Transfer and Career Success",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "CIS",
-              "number": "110",
-              "title": "Introduction to Computers",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": null
     },
     {
       "title": "Teacher Preparation A.A. Curriculum",
@@ -9376,273 +9314,6 @@
       "matched_program_slug": null
     },
     {
-      "title": "Teacher Preparation A.S. Curriculum",
-      "credential": "AS",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/college-transfer-and-general-education/teacher-preparation-associate-in-science/teacher-preparation-a-s-curriculum",
-      "total_credits": 61,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Fall Semester - 1st Year",
-          "credits_required": 15,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "ACA",
-              "number": "122",
-              "title": "Transfer and Career Success",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "COM",
-              "number": "231",
-              "title": "Public Speaking",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "EDU",
-              "number": "187",
-              "title": "Teaching and Learning for All*",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ENG",
-              "number": "111",
-              "title": "Writing and Inquiry",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "Spring Semester - 1st Year",
-          "credits_required": 16,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "ENG",
-              "number": "112",
-              "title": "Writing and Research in the Disciplines",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "EDU",
-              "number": "216",
-              "title": "Foundations of Education",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MAT",
-              "number": "172",
-              "title": "Precalculus Trigonometry",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "Fall Semester - 2nd Year",
-          "credits_required": 16,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "EDU",
-              "number": "250",
-              "title": "Teacher Licensure Preparation",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "BIO",
-              "number": "111",
-              "title": "General Biology I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "CHM",
-              "number": "151",
-              "title": "General Chemistry I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PHY",
-              "number": "151",
-              "title": "College Physics I",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "Spring Semester - 2nd Year",
-          "credits_required": 14,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "BIO",
-              "number": "112",
-              "title": "General Biology II",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "CHM",
-              "number": "152",
-              "title": "General Chemistry II",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PHY",
-              "number": "152",
-              "title": "College Physics II",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "EDU",
-              "number": "279",
-              "title": "Literacy Development and Instruction",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "SOC",
-              "number": "225",
-              "title": "Social Diversity",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": null
-    },
-    {
-      "title": "HVAC Maintenance Certificate",
-      "credential": "certificate",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/construction-technologies/air-conditioning-heating-and-refrigeration-technology/hvac-maintenance-certificate",
-      "total_credits": null,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Required Courses",
-          "credits_required": null,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "AHR",
-              "number": "110",
-              "title": "Introduction to Refrigeration",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "AHR",
-              "number": "111",
-              "title": "HVACR Electricity",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "AHR",
-              "number": "160",
-              "title": "Refrigerant Certification",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "AHR",
-              "number": "180",
-              "title": "HVACR Customer Relations",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "WOL",
-              "number": "110",
-              "title": "Basic Construction Skills",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": null
-    },
-    {
-      "title": "HVAC Installation Certificate",
-      "credential": "certificate",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/construction-technologies/air-conditioning-heating-and-refrigeration-technology/hvac-installation-certificate",
-      "total_credits": null,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Required Courses",
-          "credits_required": null,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "AHR",
-              "number": "110",
-              "title": "Introduction to Refrigeration",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "AHR",
-              "number": "111",
-              "title": "HVACR Electricity",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "AHR",
-              "number": "112",
-              "title": "Heating Technology",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "AHR",
-              "number": "151",
-              "title": "HVAC Duct Systems I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "AHR",
-              "number": "160",
-              "title": "Refrigerant Certification",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "AHR",
-              "number": "213",
-              "title": "HVACR Building Code",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": null
-    },
-    {
       "title": "Air Conditioning, Heating and Refrigeration Technology Diploma",
       "credential": "diploma",
       "program_code": null,
@@ -9765,6 +9436,67 @@
               "prefix": "ISC",
               "number": "112",
               "title": "Industrial Safety",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": null
+    },
+    {
+      "title": "HVAC Installation Certificate",
+      "credential": "certificate",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/construction-technologies/air-conditioning-heating-and-refrigeration-technology/hvac-installation-certificate",
+      "total_credits": null,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "Required Courses",
+          "credits_required": null,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "AHR",
+              "number": "110",
+              "title": "Introduction to Refrigeration",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "AHR",
+              "number": "111",
+              "title": "HVACR Electricity",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "AHR",
+              "number": "112",
+              "title": "Heating Technology",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "AHR",
+              "number": "151",
+              "title": "HVAC Duct Systems I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "AHR",
+              "number": "160",
+              "title": "Refrigerant Certification",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "AHR",
+              "number": "213",
+              "title": "HVACR Building Code",
               "credits": 0,
               "or_alternatives": []
             }
@@ -10158,6 +9890,60 @@
               "prefix": "ENG",
               "number": "116",
               "title": "Technical Report Writing",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": null
+    },
+    {
+      "title": "HVAC Maintenance Certificate",
+      "credential": "certificate",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/construction-technologies/air-conditioning-heating-and-refrigeration-technology/hvac-maintenance-certificate",
+      "total_credits": null,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "Required Courses",
+          "credits_required": null,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "AHR",
+              "number": "110",
+              "title": "Introduction to Refrigeration",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "AHR",
+              "number": "111",
+              "title": "HVACR Electricity",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "AHR",
+              "number": "160",
+              "title": "Refrigerant Certification",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "AHR",
+              "number": "180",
+              "title": "HVACR Customer Relations",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "WOL",
+              "number": "110",
+              "title": "Basic Construction Skills",
               "credits": 0,
               "or_alternatives": []
             }
@@ -10869,53 +10655,6 @@
       "matched_program_slug": null
     },
     {
-      "title": "Health Sciences Certificate - Phlebotomy",
-      "credential": "certificate",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/health-sciences/health-sciences/copy-of-health-sciences-certificate-phlebotomy",
-      "total_credits": null,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Required Courses",
-          "credits_required": null,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "PBT",
-              "number": "110",
-              "title": "Phlebotomy Experience",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "HSC",
-              "number": "111",
-              "title": "Intro to Healthcare Careers",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "HSC",
-              "number": "115",
-              "title": "Intro to Health Sys and Ethics",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "HSC",
-              "number": "121",
-              "title": "Healthcare Communication",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": null
-    },
-    {
       "title": "Health Sciences AAS",
       "credential": "AS",
       "program_code": null,
@@ -11243,10 +10982,10 @@
       "matched_program_slug": null
     },
     {
-      "title": "Health Sciences Certificate - Nurse Aide I",
+      "title": "Health Sciences Certificate - Phlebotomy",
       "credential": "certificate",
       "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/health-sciences/health-sciences/health-sciences-certificate-nurse-aide-i",
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/health-sciences/health-sciences/copy-of-health-sciences-certificate-phlebotomy",
       "total_credits": null,
       "gpa_minimum": 2,
       "description": null,
@@ -11257,9 +10996,9 @@
           "choose_n": null,
           "courses": [
             {
-              "prefix": "NAS",
-              "number": "111",
-              "title": "Nurse Aide I",
+              "prefix": "PBT",
+              "number": "110",
+              "title": "Phlebotomy Experience",
               "credits": 0,
               "or_alternatives": []
             },
@@ -11287,54 +11026,7 @@
           ]
         }
       ],
-      "matched_program_slug": "nursing"
-    },
-    {
-      "title": "Health Sciences Certificate - Nurse Aide II",
-      "credential": "certificate",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/health-sciences/health-sciences/health-sciences-certificate-nurse-aide-ii",
-      "total_credits": null,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Required Courses",
-          "credits_required": null,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "NAS",
-              "number": "112",
-              "title": "Nurse Aide II",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "HSC",
-              "number": "111",
-              "title": "Intro to Healthcare Careers",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "HSC",
-              "number": "115",
-              "title": "Intro to Health Sys and Ethics",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "HSC",
-              "number": "121",
-              "title": "Healthcare Communication",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": "nursing"
+      "matched_program_slug": null
     },
     {
       "title": "Health Sciences Diploma",
@@ -11445,6 +11137,179 @@
         }
       ],
       "matched_program_slug": null
+    },
+    {
+      "title": "LPN to RN – Bridge Program - Hybrid",
+      "credential": "other",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/health-sciences/lpn-to-rn-bridge-program-hybrid/lpn-to-rn-bridge-program",
+      "total_credits": 26,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "Spring Semester",
+          "credits_required": null,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "NUR",
+              "number": "214",
+              "title": "Nursing Transition Concepts",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "Fall Semester",
+          "credits_required": 12,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "NUR",
+              "number": "221",
+              "title": "LPN to ADN Concepts I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ENG",
+              "number": "112",
+              "title": "Writing and Research in the Disciplines",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ENG",
+              "number": "114",
+              "title": "Professional Research & Reporting",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "Spring Semester",
+          "credits_required": 14,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "NUR",
+              "number": "223",
+              "title": "LPN to ADN Concepts II",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PSY",
+              "number": "241",
+              "title": "Developmental Psychology",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "NUR",
+              "number": "117",
+              "title": "Pharmacology",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "The following are pre-requisites for the LPN to RN Bridge Program",
+          "credits_required": null,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "BIO",
+              "number": "168",
+              "title": "Anatomy and Physiology I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "BIO",
+              "number": "169",
+              "title": "Anatomy and Physiology II",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ENG",
+              "number": "111",
+              "title": "Writing and Inquiry",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "HUM",
+              "number": "115",
+              "title": "Critical Thinking",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PSY",
+              "number": "150",
+              "title": "General Psychology",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "Transfer Credits",
+          "credits_required": null,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "NUR",
+              "number": "111",
+              "title": "Introduction to Health Concepts",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "NUR",
+              "number": "112",
+              "title": "Health-Illness Concepts",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "NUR",
+              "number": "114",
+              "title": "Holistic Health Concepts",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "Course Equivalency",
+          "credits_required": null,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "NUR",
+              "number": "113",
+              "title": "Family Health Concepts",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "NUR",
+              "number": "211",
+              "title": "Health Care Concepts",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": "nursing"
     },
     {
       "title": "LPN to RN – Bridge Program - Traditional",
@@ -11613,170 +11478,91 @@
       "matched_program_slug": "nursing"
     },
     {
-      "title": "LPN to RN – Bridge Program - Hybrid",
-      "credential": "other",
+      "title": "Health Sciences Certificate - Nurse Aide II",
+      "credential": "certificate",
       "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/health-sciences/lpn-to-rn-bridge-program-hybrid/lpn-to-rn-bridge-program",
-      "total_credits": 26,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/health-sciences/health-sciences/health-sciences-certificate-nurse-aide-ii",
+      "total_credits": null,
       "gpa_minimum": 2,
       "description": null,
       "requirement_groups": [
         {
-          "name": "Spring Semester",
+          "name": "Required Courses",
           "credits_required": null,
           "choose_n": null,
           "courses": [
             {
-              "prefix": "NUR",
-              "number": "214",
-              "title": "Nursing Transition Concepts",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "Fall Semester",
-          "credits_required": 12,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "NUR",
-              "number": "221",
-              "title": "LPN to ADN Concepts I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ENG",
+              "prefix": "NAS",
               "number": "112",
-              "title": "Writing and Research in the Disciplines",
+              "title": "Nurse Aide II",
               "credits": 0,
               "or_alternatives": []
             },
             {
-              "prefix": "ENG",
-              "number": "114",
-              "title": "Professional Research & Reporting",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "Spring Semester",
-          "credits_required": 14,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "NUR",
-              "number": "223",
-              "title": "LPN to ADN Concepts II",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PSY",
-              "number": "241",
-              "title": "Developmental Psychology",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "NUR",
-              "number": "117",
-              "title": "Pharmacology",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "The following are pre-requisites for the LPN to RN Bridge Program",
-          "credits_required": null,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "BIO",
-              "number": "168",
-              "title": "Anatomy and Physiology I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "BIO",
-              "number": "169",
-              "title": "Anatomy and Physiology II",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ENG",
+              "prefix": "HSC",
               "number": "111",
-              "title": "Writing and Inquiry",
+              "title": "Intro to Healthcare Careers",
               "credits": 0,
               "or_alternatives": []
             },
             {
-              "prefix": "HUM",
+              "prefix": "HSC",
               "number": "115",
-              "title": "Critical Thinking",
+              "title": "Intro to Health Sys and Ethics",
               "credits": 0,
               "or_alternatives": []
             },
             {
-              "prefix": "PSY",
-              "number": "150",
-              "title": "General Psychology",
+              "prefix": "HSC",
+              "number": "121",
+              "title": "Healthcare Communication",
               "credits": 0,
               "or_alternatives": []
             }
           ]
-        },
+        }
+      ],
+      "matched_program_slug": "nursing"
+    },
+    {
+      "title": "Health Sciences Certificate - Nurse Aide I",
+      "credential": "certificate",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/health-sciences/health-sciences/health-sciences-certificate-nurse-aide-i",
+      "total_credits": null,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
         {
-          "name": "Transfer Credits",
+          "name": "Required Courses",
           "credits_required": null,
           "choose_n": null,
           "courses": [
             {
-              "prefix": "NUR",
+              "prefix": "NAS",
               "number": "111",
-              "title": "Introduction to Health Concepts",
+              "title": "Nurse Aide I",
               "credits": 0,
               "or_alternatives": []
             },
             {
-              "prefix": "NUR",
-              "number": "112",
-              "title": "Health-Illness Concepts",
+              "prefix": "HSC",
+              "number": "111",
+              "title": "Intro to Healthcare Careers",
               "credits": 0,
               "or_alternatives": []
             },
             {
-              "prefix": "NUR",
-              "number": "114",
-              "title": "Holistic Health Concepts",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "Course Equivalency",
-          "credits_required": null,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "NUR",
-              "number": "113",
-              "title": "Family Health Concepts",
+              "prefix": "HSC",
+              "number": "115",
+              "title": "Intro to Health Sys and Ethics",
               "credits": 0,
               "or_alternatives": []
             },
             {
-              "prefix": "NUR",
-              "number": "211",
-              "title": "Health Care Concepts",
+              "prefix": "HSC",
+              "number": "121",
+              "title": "Healthcare Communication",
               "credits": 0,
               "or_alternatives": []
             }
@@ -12140,198 +11926,6 @@
               "prefix": "PLU",
               "number": "111",
               "title": "Intro to Basic Plumbing",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ISC",
-              "number": "112",
-              "title": "Industrial Safety",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": null
-    },
-    {
-      "title": "Industrial Systems Technology Diploma",
-      "credential": "diploma",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/industrial-technologies/industrial-systems-technology/industrial-systems-technology-diploma",
-      "total_credits": 43,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Fall Semester",
-          "credits_required": 16,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "ACA",
-              "number": "115",
-              "title": "Success & Study Skills",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ACA",
-              "number": "122",
-              "title": "Transfer and Career Success",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ELC",
-              "number": "112",
-              "title": "DC/AC Electricity",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ELC",
-              "number": "118",
-              "title": "National Electrical Code",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "HYD",
-              "number": "110",
-              "title": "Hydraulics/Pneumatics I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MNT",
-              "number": "160",
-              "title": "Industrial Fabrication",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "WOL",
-              "number": "110",
-              "title": "Basic Construction Skills",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "Spring Semester",
-          "credits_required": 18,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "BPR",
-              "number": "111",
-              "title": "Print Reading",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ISC",
-              "number": "112",
-              "title": "Industrial Safety",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MAT",
-              "number": "110",
-              "title": "Mathematical Measurement and Literacy",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MEC",
-              "number": "130",
-              "title": "Mechanisms",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "MNT",
-              "number": "150",
-              "title": "Basic Building Maintenance",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PLU",
-              "number": "111",
-              "title": "Intro to Basic Plumbing",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "WLD",
-              "number": "112",
-              "title": "Basic Welding Processes",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "WLD",
-              "number": "121",
-              "title": "GMAW (MIG) FCAW/Plate",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "Summer Semester",
-          "credits_required": 9,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "AHR",
-              "number": "120",
-              "title": "HVACR Maintenance",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ELC",
-              "number": "117",
-              "title": "Motors and Controls",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ENG",
-              "number": "111",
-              "title": "Writing and Inquiry",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": null
-    },
-    {
-      "title": "Machining Certificate",
-      "credential": "certificate",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/industrial-technologies/industrial-systems-technology/machining-certificate",
-      "total_credits": 8,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Spring Semester",
-          "credits_required": 8,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "MAC",
-              "number": "111",
-              "title": "Machining Technology I",
               "credits": 0,
               "or_alternatives": []
             },
@@ -12752,6 +12346,165 @@
       "matched_program_slug": null
     },
     {
+      "title": "Industrial Systems Technology Diploma",
+      "credential": "diploma",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/industrial-technologies/industrial-systems-technology/industrial-systems-technology-diploma",
+      "total_credits": 43,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "Fall Semester",
+          "credits_required": 16,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "ACA",
+              "number": "115",
+              "title": "Success & Study Skills",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ACA",
+              "number": "122",
+              "title": "Transfer and Career Success",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ELC",
+              "number": "112",
+              "title": "DC/AC Electricity",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ELC",
+              "number": "118",
+              "title": "National Electrical Code",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "HYD",
+              "number": "110",
+              "title": "Hydraulics/Pneumatics I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "MNT",
+              "number": "160",
+              "title": "Industrial Fabrication",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "WOL",
+              "number": "110",
+              "title": "Basic Construction Skills",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "Spring Semester",
+          "credits_required": 18,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "BPR",
+              "number": "111",
+              "title": "Print Reading",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ISC",
+              "number": "112",
+              "title": "Industrial Safety",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "MAT",
+              "number": "110",
+              "title": "Mathematical Measurement and Literacy",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "MEC",
+              "number": "130",
+              "title": "Mechanisms",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "MNT",
+              "number": "150",
+              "title": "Basic Building Maintenance",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PLU",
+              "number": "111",
+              "title": "Intro to Basic Plumbing",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "WLD",
+              "number": "112",
+              "title": "Basic Welding Processes",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "WLD",
+              "number": "121",
+              "title": "GMAW (MIG) FCAW/Plate",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "Summer Semester",
+          "credits_required": 9,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "AHR",
+              "number": "120",
+              "title": "HVACR Maintenance",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ELC",
+              "number": "117",
+              "title": "Motors and Controls",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ENG",
+              "number": "111",
+              "title": "Writing and Inquiry",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": null
+    },
+    {
       "title": "Commercial and Industrial Welding Certificate",
       "credential": "certificate",
       "program_code": null,
@@ -12799,51 +12552,37 @@
       "matched_program_slug": "welding"
     },
     {
-      "title": "Structural Welding Certificate",
+      "title": "Machining Certificate",
       "credential": "certificate",
       "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/industrial-technologies/welding-technology/structural-welding-certificate",
-      "total_credits": 14,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/industrial-technologies/industrial-systems-technology/machining-certificate",
+      "total_credits": 8,
       "gpa_minimum": 2,
       "description": null,
       "requirement_groups": [
         {
-          "name": "Required Courses",
-          "credits_required": 14,
+          "name": "Spring Semester",
+          "credits_required": 8,
           "choose_n": null,
           "courses": [
             {
-              "prefix": "WLD",
-              "number": "110",
-              "title": "Cutting Processes",
+              "prefix": "MAC",
+              "number": "111",
+              "title": "Machining Technology I",
               "credits": 0,
               "or_alternatives": []
             },
             {
-              "prefix": "WLD",
-              "number": "115",
-              "title": "SMAW (Stick) Plate",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "WLD",
-              "number": "116",
-              "title": "SMAW (Stick) Plate/Pipe",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "WLD",
-              "number": "141",
-              "title": "Symbols and Specifications",
+              "prefix": "ISC",
+              "number": "112",
+              "title": "Industrial Safety",
               "credits": 0,
               "or_alternatives": []
             }
           ]
         }
       ],
-      "matched_program_slug": "welding"
+      "matched_program_slug": null
     },
     {
       "title": "Welding Processes I Certificate",
@@ -13232,149 +12971,51 @@
       "matched_program_slug": "welding"
     },
     {
-      "title": "911 Communications and Operations A.A.S.",
-      "credential": "other",
+      "title": "Structural Welding Certificate",
+      "credential": "certificate",
       "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/public-service-technologies/911-communications-and-operations/911-communications-and-operations-aas",
-      "total_credits": 38,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/industrial-technologies/welding-technology/structural-welding-certificate",
+      "total_credits": 14,
       "gpa_minimum": 2,
       "description": null,
       "requirement_groups": [
         {
-          "name": "Fall Semester",
-          "credits_required": 13,
+          "name": "Required Courses",
+          "credits_required": 14,
           "choose_n": null,
           "courses": [
             {
-              "prefix": "ACA",
-              "number": "122",
-              "title": "Transfer and Career Success",
+              "prefix": "WLD",
+              "number": "110",
+              "title": "Cutting Processes",
               "credits": 0,
               "or_alternatives": []
             },
             {
-              "prefix": "CTI",
-              "number": "120",
-              "title": "Network and Security Foundation",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ENG",
-              "number": "111",
-              "title": "Writing and Inquiry",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PSY",
-              "number": "150",
-              "title": "General Psychology",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "SOC",
-              "number": "210",
-              "title": "Introduction to Sociology",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "BUS",
-              "number": "137",
-              "title": "Principles of Management",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "SOC",
-              "number": "220",
-              "title": "Social Problems",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "Winter Session",
-          "credits_required": 3,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "POL",
-              "number": "120",
-              "title": "American Government",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "Spring Semester",
-          "credits_required": 16,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "MAT",
-              "number": "152",
-              "title": "Statistical Methods I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "BUS",
-              "number": "153",
-              "title": "Human Resource Management",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PAD",
-              "number": "152",
-              "title": "Ethics in Government",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PAD",
-              "number": "252",
-              "title": "Public Policy Analysis",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "SOC",
-              "number": "225",
-              "title": "Social Diversity",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "Summer Semester",
-          "credits_required": 6,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "COM",
-              "number": "120",
-              "title": "Intro to Interpersonal Communication",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "HUM",
+              "prefix": "WLD",
               "number": "115",
-              "title": "Critical Thinking",
+              "title": "SMAW (Stick) Plate",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "WLD",
+              "number": "116",
+              "title": "SMAW (Stick) Plate/Pipe",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "WLD",
+              "number": "141",
+              "title": "Symbols and Specifications",
               "credits": 0,
               "or_alternatives": []
             }
           ]
         }
       ],
-      "matched_program_slug": null
+      "matched_program_slug": "welding"
     },
     {
       "title": "Basic Law Enforcement Training",
@@ -13595,6 +13236,151 @@
               "prefix": "PSY",
               "number": "150",
               "title": "General Psychology",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": null
+    },
+    {
+      "title": "911 Communications and Operations A.A.S.",
+      "credential": "other",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/public-service-technologies/911-communications-and-operations/911-communications-and-operations-aas",
+      "total_credits": 38,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "Fall Semester",
+          "credits_required": 13,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "ACA",
+              "number": "122",
+              "title": "Transfer and Career Success",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "CTI",
+              "number": "120",
+              "title": "Network and Security Foundation",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ENG",
+              "number": "111",
+              "title": "Writing and Inquiry",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PSY",
+              "number": "150",
+              "title": "General Psychology",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "SOC",
+              "number": "210",
+              "title": "Introduction to Sociology",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "BUS",
+              "number": "137",
+              "title": "Principles of Management",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "SOC",
+              "number": "220",
+              "title": "Social Problems",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "Winter Session",
+          "credits_required": 3,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "POL",
+              "number": "120",
+              "title": "American Government",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "Spring Semester",
+          "credits_required": 16,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "MAT",
+              "number": "152",
+              "title": "Statistical Methods I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "BUS",
+              "number": "153",
+              "title": "Human Resource Management",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PAD",
+              "number": "152",
+              "title": "Ethics in Government",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PAD",
+              "number": "252",
+              "title": "Public Policy Analysis",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "SOC",
+              "number": "225",
+              "title": "Social Diversity",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "Summer Semester",
+          "credits_required": 6,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "COM",
+              "number": "120",
+              "title": "Intro to Interpersonal Communication",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "HUM",
+              "number": "115",
+              "title": "Critical Thinking",
               "credits": 0,
               "or_alternatives": []
             }
@@ -13871,6 +13657,53 @@
       "matched_program_slug": null
     },
     {
+      "title": "Criminal Justice Fundamentals Certificate",
+      "credential": "certificate",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/public-service-technologies/criminal-justice-technology/criminal-justice-fundamentals-certificate",
+      "total_credits": 12,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "Required Courses",
+          "credits_required": 12,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "CJC",
+              "number": "111",
+              "title": "Introduction to Criminal Justice",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "CJC",
+              "number": "121",
+              "title": "Law Enforcement Operations",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "CJC",
+              "number": "141",
+              "title": "Corrections",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PSY",
+              "number": "150",
+              "title": "General Psychology",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": "criminal-justice"
+    },
+    {
       "title": "Criminal Justice Technology A.A.S.",
       "credential": "AS",
       "program_code": null,
@@ -14120,53 +13953,6 @@
       "matched_program_slug": "criminal-justice"
     },
     {
-      "title": "Criminal Justice Fundamentals Certificate",
-      "credential": "certificate",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/public-service-technologies/criminal-justice-technology/criminal-justice-fundamentals-certificate",
-      "total_credits": 12,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Required Courses",
-          "credits_required": 12,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "CJC",
-              "number": "111",
-              "title": "Introduction to Criminal Justice",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "CJC",
-              "number": "121",
-              "title": "Law Enforcement Operations",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "CJC",
-              "number": "141",
-              "title": "Corrections",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PSY",
-              "number": "150",
-              "title": "General Psychology",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": "criminal-justice"
-    },
-    {
       "title": "Homeland Security Certificate",
       "credential": "certificate",
       "program_code": null,
@@ -14322,7 +14108,7 @@
       "matched_program_slug": null
     },
     {
-      "title": "Administrator Early Childhood Certificate",
+      "title": "Early Childhood Administration Certificate",
       "credential": "certificate",
       "program_code": null,
       "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/public-service-technologies/early-childhood-education/administrator-early-childhood-certificate",
@@ -14367,6 +14153,151 @@
               "prefix": "EDU",
               "number": "262",
               "title": "Early Childhood Administration II",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": "early-childhood-education"
+    },
+    {
+      "title": "Early Childhood Education Diploma",
+      "credential": "diploma",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/public-service-technologies/early-childhood-education/early-childhood-education-diploma",
+      "total_credits": 45,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "Fall Semester",
+          "credits_required": 20,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "ACA",
+              "number": "115",
+              "title": "Success & Study Skills",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ACA",
+              "number": "122",
+              "title": "Transfer and Career Success",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ENG",
+              "number": "111",
+              "title": "Writing and Inquiry",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "EDU",
+              "number": "119",
+              "title": "Introduction to Early Childhood Education",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "EDU",
+              "number": "144",
+              "title": "Child Development I",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "EDU",
+              "number": "146",
+              "title": "Child Guidance",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "EDU",
+              "number": "221",
+              "title": "Children with Exceptionalities",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "EDU",
+              "number": "145",
+              "title": "Child Development II",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "Spring Semester",
+          "credits_required": 12,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "CIS",
+              "number": "110",
+              "title": "Introduction to Computers",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "EDU",
+              "number": "131",
+              "title": "Child, Family, and Community",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "EDU",
+              "number": "151",
+              "title": "Creative Activities",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "EDU",
+              "number": "153",
+              "title": "Health, Safety and Nutrition",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        },
+        {
+          "name": "Fall Semester",
+          "credits_required": 13,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "MAT",
+              "number": "110",
+              "title": "Mathematical Measurement and Literacy",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "EDU",
+              "number": "234",
+              "title": "Infants, Toddlers, and Twos",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "EDU",
+              "number": "280",
+              "title": "Language and Literacy Experiences",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "EDU",
+              "number": "284",
+              "title": "Early Childhood Capstone Practicum",
               "credits": 0,
               "or_alternatives": []
             }
@@ -14584,151 +14515,6 @@
       "matched_program_slug": "early-childhood-education"
     },
     {
-      "title": "Early Childhood Education Diploma",
-      "credential": "diploma",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/public-service-technologies/early-childhood-education/early-childhood-education-diploma",
-      "total_credits": 45,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Fall Semester",
-          "credits_required": 20,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "ACA",
-              "number": "115",
-              "title": "Success & Study Skills",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ACA",
-              "number": "122",
-              "title": "Transfer and Career Success",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ENG",
-              "number": "111",
-              "title": "Writing and Inquiry",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "EDU",
-              "number": "119",
-              "title": "Introduction to Early Childhood Education",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "EDU",
-              "number": "144",
-              "title": "Child Development I",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "EDU",
-              "number": "146",
-              "title": "Child Guidance",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "EDU",
-              "number": "221",
-              "title": "Children with Exceptionalities",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "EDU",
-              "number": "145",
-              "title": "Child Development II",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "Spring Semester",
-          "credits_required": 12,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "CIS",
-              "number": "110",
-              "title": "Introduction to Computers",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "EDU",
-              "number": "131",
-              "title": "Child, Family, and Community",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "EDU",
-              "number": "151",
-              "title": "Creative Activities",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "EDU",
-              "number": "153",
-              "title": "Health, Safety and Nutrition",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        },
-        {
-          "name": "Fall Semester",
-          "credits_required": 13,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "MAT",
-              "number": "110",
-              "title": "Mathematical Measurement and Literacy",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "EDU",
-              "number": "234",
-              "title": "Infants, Toddlers, and Twos",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "EDU",
-              "number": "280",
-              "title": "Language and Literacy Experiences",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "EDU",
-              "number": "284",
-              "title": "Early Childhood Capstone Practicum",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": "early-childhood-education"
-    },
-    {
       "title": "Early Childhood Education – Licensure and Non-Licensure A.A.S.",
       "credential": "AS",
       "program_code": null,
@@ -14916,6 +14702,60 @@
       "matched_program_slug": "early-childhood-education"
     },
     {
+      "title": "Lead Teacher Early Childhood Certificate",
+      "credential": "certificate",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/public-service-technologies/early-childhood-education/lead-teacher-early-childhood-certificate",
+      "total_credits": 16,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "Required Courses",
+          "credits_required": 16,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "CIS",
+              "number": "110",
+              "title": "Introduction to Computers",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "EDU",
+              "number": "119",
+              "title": "Introduction to Early Childhood Education",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "EDU",
+              "number": "131",
+              "title": "Child, Family, and Community",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "EDU",
+              "number": "146",
+              "title": "Child Guidance",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "PSY",
+              "number": "150",
+              "title": "General Psychology",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": "early-childhood-education"
+    },
+    {
       "title": "Early Childhood Preschool Certificate",
       "credential": "certificate",
       "program_code": null,
@@ -15024,93 +14864,6 @@
       "matched_program_slug": null
     },
     {
-      "title": "Lead Teacher Early Childhood Certificate",
-      "credential": "certificate",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/public-service-technologies/early-childhood-education/lead-teacher-early-childhood-certificate",
-      "total_credits": 16,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "Required Courses",
-          "credits_required": 16,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "CIS",
-              "number": "110",
-              "title": "Introduction to Computers",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "EDU",
-              "number": "119",
-              "title": "Introduction to Early Childhood Education",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "EDU",
-              "number": "131",
-              "title": "Child, Family, and Community",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "EDU",
-              "number": "146",
-              "title": "Child Guidance",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "PSY",
-              "number": "150",
-              "title": "General Psychology",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": "early-childhood-education"
-    },
-    {
-      "title": "General Occupational Technology",
-      "credential": "other",
-      "program_code": null,
-      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/public-service-technologies/general-occupational-technology/general-occupational-technology",
-      "total_credits": null,
-      "gpa_minimum": 2,
-      "description": null,
-      "requirement_groups": [
-        {
-          "name": "II. Other Required Hours (50 SHC)",
-          "credits_required": null,
-          "choose_n": null,
-          "courses": [
-            {
-              "prefix": "ACA",
-              "number": "115",
-              "title": "Success & Study Skills",
-              "credits": 0,
-              "or_alternatives": []
-            },
-            {
-              "prefix": "ACA",
-              "number": "122",
-              "title": "Transfer and Career Success",
-              "credits": 0,
-              "or_alternatives": []
-            }
-          ]
-        }
-      ],
-      "matched_program_slug": null
-    },
-    {
       "title": "General Occupational Technology Process Operator Certificate",
       "credential": "certificate",
       "program_code": null,
@@ -15156,6 +14909,39 @@
               "prefix": "ISC",
               "number": "112",
               "title": "Industrial Safety",
+              "credits": 0,
+              "or_alternatives": []
+            }
+          ]
+        }
+      ],
+      "matched_program_slug": null
+    },
+    {
+      "title": "General Occupational Technology",
+      "credential": "other",
+      "program_code": null,
+      "catalog_url": "https://bladencc.smartcatalogiq.com/en/2026-2027/academic-catalog/curriculum-programs-of-study/public-service-technologies/general-occupational-technology/general-occupational-technology",
+      "total_credits": null,
+      "gpa_minimum": 2,
+      "description": null,
+      "requirement_groups": [
+        {
+          "name": "II. Other Required Hours (50 SHC)",
+          "credits_required": null,
+          "choose_n": null,
+          "courses": [
+            {
+              "prefix": "ACA",
+              "number": "115",
+              "title": "Success & Study Skills",
+              "credits": 0,
+              "or_alternatives": []
+            },
+            {
+              "prefix": "ACA",
+              "number": "122",
+              "title": "Transfer and Career Success",
               "credits": 0,
               "or_alternatives": []
             }
