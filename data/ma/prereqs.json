@@ -215,15 +215,33 @@
     ],
     "source": "middlesex"
   },
-  "AGR 115": {
-    "text": "None;Recomm: SCI 137",
+  "AGR 118": {
+    "text": "ENG 090 and ENG 094, or satisfactory placement",
     "courses": [
-      "SCI 137"
+      "ENG 090",
+      "ENG 094"
     ],
     "source": "gcc"
   },
-  "AGR 118": {
+  "AGR 124": {
     "text": "ENG 090 and ENG 094, or satisfactory placement",
+    "courses": [
+      "ENG 090",
+      "ENG 094"
+    ],
+    "source": "gcc"
+  },
+  "AGR 137": {
+    "text": "ENG 090 and ENG 094, or satisfactory placement. Recomm: Any of the following: BIO 102, any course coded AGR.",
+    "courses": [
+      "BIO 102",
+      "ENG 090",
+      "ENG 094"
+    ],
+    "source": "gcc"
+  },
+  "AGR 138": {
+    "text": "ENG 090 and ENG 094, or satisfactory placement.",
     "courses": [
       "ENG 090",
       "ENG 094"
@@ -434,10 +452,9 @@
     ]
   },
   "ART 121": {
-    "text": "ENG 094 or concurrent enrollment or satisfactory placement.Recomm: ENG 090 or satisfactory placement",
+    "text": "Satisfactory placement into ENG101",
     "courses": [
-      "ENG 090",
-      "ENG 094"
+      "ENG 101"
     ],
     "source": "gcc"
   },
@@ -535,24 +552,6 @@
       "ART 121"
     ],
     "source": "middlesex"
-  },
-  "ART 155": {
-    "text": "ENG 094 or satisfactory placementRecomm: ART 121 and ENG 090 or satisfactory placement",
-    "courses": [
-      "ART 121",
-      "ENG 090",
-      "ENG 094"
-    ],
-    "source": "gcc"
-  },
-  "ART 161": {
-    "text": "ENG 094, or satisfactory placementRecomm: ART 121 and ENG 090 or satisfactory placement",
-    "courses": [
-      "ART 121",
-      "ENG 090",
-      "ENG 094"
-    ],
-    "source": "gcc"
   },
   "ART 165": {
     "text": "Completion of ART 104, ART 153, and ART 161",
@@ -675,28 +674,6 @@
     ],
     "source": "gcc"
   },
-  "ART 241": {
-    "text": "ART 121 and ART 132",
-    "courses": [
-      "ART 121",
-      "ART 132"
-    ],
-    "source": "gcc"
-  },
-  "ART 242": {
-    "text": "ART 241",
-    "courses": [
-      "ART 241"
-    ],
-    "source": "gcc"
-  },
-  "ART 243": {
-    "text": "ART 242",
-    "courses": [
-      "ART 242"
-    ],
-    "source": "gcc"
-  },
   "ART 244": {
     "text": "ART 144 or the permission of the instructor",
     "courses": [
@@ -712,21 +689,6 @@
     ],
     "source": "gcc"
   },
-  "ART 251": {
-    "text": "ART 151Recomm: ART 152",
-    "courses": [
-      "ART 152"
-    ],
-    "source": "gcc"
-  },
-  "ART 252": {
-    "text": "ART 251 Recomm: ART 152",
-    "courses": [
-      "ART 152",
-      "ART 251"
-    ],
-    "source": "gcc"
-  },
   "ART 256": {
     "text": "ART 121 (min D-) or ART 121 (min D-) or ART 121 (min T) or ART 121 (min T) or ART 125 (min D-) or ART 125 (min D-) or ART 125 (min T) or ART 125 (min T)",
     "courses": [
@@ -739,33 +701,6 @@
     "courses": [
       "ART 252"
     ]
-  },
-  "ART 280": {
-    "text": "ART 161.",
-    "courses": [
-      "ART 161"
-    ],
-    "source": "gcc"
-  },
-  "ART 281": {
-    "text": "ART 161 and ART 121 or permissions of the Department Chair",
-    "courses": [
-      "ART 121",
-      "ART 161"
-    ],
-    "source": "gcc"
-  },
-  "ART 282": {
-    "text": "ART 281",
-    "courses": [
-      "ART 281"
-    ],
-    "source": "gcc"
-  },
-  "ART 290": {
-    "text": "Two 200-level courses coded ART",
-    "courses": [],
-    "source": "gcc"
   },
   "ASL 101": {
     "text": "ENG 090 and ENG 094, or satisfactory placement",
@@ -966,10 +901,11 @@
     "source": "gcc"
   },
   "BIO 126": {
-    "text": "ENG 090 and ENG 094, or satisfactory placement.",
+    "text": "ENG 090 and ENG 094, or satisfactory placement; concurrent enrollment in MAT 120 or satisfactory placement.",
     "courses": [
       "ENG 090",
-      "ENG 094"
+      "ENG 094",
+      "MAT 120"
     ],
     "source": "gcc"
   },
@@ -986,10 +922,11 @@
     "source": "gcc"
   },
   "BIO 127": {
-    "text": "BIO 126 or BIO 102",
+    "text": "BIO 126 or BIO 102Recomm: ENG 101 and MAT 120 strongly recommended.",
     "courses": [
-      "BIO 102",
-      "BIO 126"
+      "BIO 126",
+      "ENG 101",
+      "MAT 120"
     ],
     "source": "gcc"
   },
@@ -1169,26 +1106,22 @@
     ]
   },
   "BIO 215": {
-    "text": "BIO 126 with a grade of C or better or a college level equivalent within the last ten years with a grade of C or better; ENG 090 and ENG 094 or satisfactory placement; MAT 120 or satisfactory placement.Recomm: MAT 107",
+    "text": "BIO 126 (or equivalent) within the last 10 years, with a grade of C or better; ENG 090 and ENG 094 or satisfactory placement",
     "courses": [
       "BIO 126",
       "ENG 090",
-      "ENG 094",
-      "MAT 107",
-      "MAT 120"
+      "ENG 094"
     ],
     "source": "gcc"
   },
   "BIO 216": {
-    "text": "BIO 126 with a grade of C or better or a college level equivalent within the last ten years with a grade of C or better; one of the following: BIO 215 (BIO 195) or a grade of B or better within the past 5 years in BIO 194; ENG 090, and ENG 094 or satisfactory placement; MAT 120 or satisfactory placement.",
+    "text": "BIO 215 in the last 7 years, OR a combination of both BIO 126 or a college level equivalent within the last ten years with a grade of C or better, AND BIO 194 with a grade of B or better within the past 7 years; ENG 090 and ENG 094 or satisfactory placement.",
     "courses": [
       "BIO 126",
       "BIO 194",
-      "BIO 195",
       "BIO 215",
       "ENG 090",
-      "ENG 094",
-      "MAT 120"
+      "ENG 094"
     ],
     "source": "gcc"
   },
@@ -1206,8 +1139,9 @@
     ]
   },
   "BIO 220": {
-    "text": "ENG 090, ENG 094, MAT 107 or concurrentenrollment in MAT 107; 2 lab sciences: either 2 fromGroup A or 1 from Group Aand 1 from Group B.  Group A: BIO 102, BIO 120, BIO 126, BIO127, GEO 102Group B: BIO 104, BIO 130 and BIO 130L, BIO 205,CHE 111,  PHY 101, PHY 111,SCI 138.",
+    "text": "ENG 090, ENG 094, MAT 107 or concurrent enrollment in MAT 107; 2 lab sciences: either 2 from Group A or 1 from Group A and 1 from Group B.  Group A: BIO 102, BIO 120, BIO 126, BIO127, GEO 102, Group B: AGR 138 (SCI 138), BIO 104, BIO 130 and BIO 130L, BIO 205, CHE 111, PHY 101, PHY 111.",
     "courses": [
+      "AGR 138",
       "BIO 102",
       "BIO 104",
       "BIO 120",
@@ -1219,6 +1153,7 @@
       "CHE 111",
       "ENG 090",
       "ENG 094",
+      "GEO 102",
       "MAT 107",
       "PHY 101",
       "PHY 111",
@@ -1978,10 +1913,11 @@
     "source": "gcc"
   },
   "CHE 111": {
-    "text": "ENG 090, ENG 094, MAT 120, or satisfactory placement",
+    "text": "ENG 090, ENG 094, MAT 120, or satisfactory placementRecomm: MAT 107 corequisite",
     "courses": [
       "ENG 090",
       "ENG 094",
+      "MAT 107",
       "MAT 120"
     ],
     "source": "gcc"
@@ -2609,9 +2545,10 @@
     "source": "gcc"
   },
   "CMN 201": {
-    "text": "ENG 101",
+    "text": "ENG 101Recomm: CMN 153 (HUM 153)",
     "courses": [
-      "ENG 101"
+      "CMN 153",
+      "HUM 153"
     ],
     "source": "gcc"
   },
@@ -3699,6 +3636,16 @@
       "CSO 205"
     ]
   },
+  "CSW 058": {
+    "text": "64 continual training hours w/in 3 years of start date with any wilderness medical training program. Students must be 18 years of age to attend this course.",
+    "courses": [],
+    "source": "gcc"
+  },
+  "CSW 066": {
+    "text": "must be hungry. If more of us valued food and cheer and song above hoarded gold, it would be a merrier world. J.R.R. Tolkien",
+    "courses": [],
+    "source": "gcc"
+  },
   "CSW 086": {
     "text": "Medical Insurance Billing (CSW 082) or previous knowledge. May be taken concurrently with CSW 082.",
     "courses": [
@@ -3706,14 +3653,11 @@
     ],
     "source": "gcc"
   },
-  "CSW 391": {
-    "text": "Students must have proficiency with mathematical operations with whole numbers, decimals, fractions and percents (or permission of instructor)",
-    "courses": [],
-    "source": "gcc"
-  },
-  "CSW 415": {
-    "text": "basic computer skills.",
-    "courses": [],
+  "CSW 392": {
+    "text": "CSW 391, proficiency with mathematical operations with whole numbers, decimals, fractions and percents, or permission of instructor.",
+    "courses": [
+      "CSW 391"
+    ],
     "source": "gcc"
   },
   "CUL 101": {
@@ -4756,9 +4700,18 @@
     ]
   },
   "EDU 215": {
-    "text": "Declared major in Early Childhood Education. EDU 101 with a C- or higher and a G.P.A. of2.5 or higher and permission of the department chair.",
+    "text": "Declared major in Early Childhood Education. EDU 101 with a C- or higher and a G.P.A. of 2.5 or higher and permission of the department chairRecomm: EDU 201",
     "courses": [
-      "EDU 101"
+      "EDU 101",
+      "EDU 201"
+    ],
+    "source": "gcc"
+  },
+  "EDU 216": {
+    "text": "EDU 101, EDU 144, and permission of department chair",
+    "courses": [
+      "EDU 101",
+      "EDU 144"
     ],
     "source": "gcc"
   },
@@ -4990,12 +4943,13 @@
     "source": "gcc"
   },
   "EGR 124": {
-    "text": "MAT 107 or satisfactory placement into MAT 108 or concurrent enrollment in MAT 107. ENG 090 and ENG094 or satisfactory placement.",
+    "text": "MAT 107 or satisfactory placement into MAT 108 or concurrent enrollment in MAT 107. ENG 090 and ENG094 or satisfactory placement.Recomm: PHY 112 or concurrent enrollment in PHY 112",
     "courses": [
       "ENG 090",
       "ENG 094",
       "MAT 107",
-      "MAT 108"
+      "MAT 108",
+      "PHY 112"
     ],
     "source": "gcc"
   },
@@ -5016,7 +4970,7 @@
     "source": "gcc"
   },
   "EGR 206": {
-    "text": "EGR 205 or  permission of instructor",
+    "text": "EGR 205 or permission of instructor",
     "courses": [
       "EGR 205"
     ],
@@ -5376,6 +5330,14 @@
       "ENG 095"
     ]
   },
+  "ENG 101D": {
+    "text": "ENG 090 and ENG 094, or satisfactory placement",
+    "courses": [
+      "ENG 090",
+      "ENG 094"
+    ],
+    "source": "gcc"
+  },
   "ENG 101H": {
     "text": "ENG 095 (min C) or ENG 098 (min C) or ENG 101H (min C)",
     "courses": [
@@ -5486,13 +5448,6 @@
       "ENG 101H"
     ]
   },
-  "ENG 122": {
-    "text": "ENG 101 Recomm: Any Behavioral and Social Sciences General Education Electives or Natural or Physical Science General Education Elective.",
-    "courses": [
-      "ENG 101"
-    ],
-    "source": "gcc"
-  },
   "ENG 125": {
     "text": "Eligible for ENG 101",
     "courses": [
@@ -5590,6 +5545,13 @@
     ],
     "source": "middlesex"
   },
+  "ENG 195": {
+    "text": "ENG 101 and permission of the instructor.",
+    "courses": [
+      "ENG 101"
+    ],
+    "source": "gcc"
+  },
   "ENG 200": {
     "text": "Completion of ENG 102 and ENG 150",
     "courses": [
@@ -5605,13 +5567,6 @@
       "ENG 095",
       "ENG 111"
     ]
-  },
-  "ENG 204": {
-    "text": "ENG 112, 114, or 116",
-    "courses": [
-      "ENG 112"
-    ],
-    "source": "gcc"
   },
   "ENG 205": {
     "text": "ENG 102 (min C) or ENG 102H (min C)",
@@ -5636,13 +5591,6 @@
     ],
     "source": "gcc"
   },
-  "ENG 207H": {
-    "text": "ENG 112, 114, or 116.",
-    "courses": [
-      "ENG 112"
-    ],
-    "source": "gcc"
-  },
   "ENG 208": {
     "text": "ENG 112, 114, or 116",
     "courses": [
@@ -5657,6 +5605,13 @@
     ],
     "source": "gcc"
   },
+  "ENG 210H": {
+    "text": "ENG 112, 114, or 116",
+    "courses": [
+      "ENG 112"
+    ],
+    "source": "gcc"
+  },
   "ENG 211": {
     "text": "ENG 102 (min D-) or ENG 102 (min D-) or ENG 102 (min T) or ENG 102 (min T) or ENG 104 (min D-) or ENG 104 (min D-) or ENG 104 (min T) or ENG 104 (min T)",
     "courses": [
@@ -5664,19 +5619,26 @@
       "ENG 104"
     ]
   },
-  "ENG 212": {
-    "text": "ENG 112, 114, or 116",
-    "courses": [
-      "ENG 112"
-    ],
-    "source": "gcc"
-  },
   "ENG 217": {
     "text": "ENG 102 (min D-) or ENG 102 (min D-) or ENG 102 (min T) or ENG 102 (min T) or ENG 104 (min D-) or ENG 104 (min D-) or ENG 104 (min T) or ENG 104 (min T)",
     "courses": [
       "ENG 102",
       "ENG 104"
     ]
+  },
+  "ENG 221": {
+    "text": "ENG 112, 114, or 116",
+    "courses": [
+      "ENG 112"
+    ],
+    "source": "gcc"
+  },
+  "ENG 221H": {
+    "text": "ENG 112, 114, or 116",
+    "courses": [
+      "ENG 112"
+    ],
+    "source": "gcc"
   },
   "ENG 224": {
     "text": "ENG 102 (min D-) or ENG 102 (min D-) or ENG 102 (min T) or ENG 102 (min T) or ENG 104 (min D-) or ENG 104 (min D-) or ENG 104 (min T) or ENG 104 (min T)",
@@ -5738,13 +5700,6 @@
     ],
     "source": "gcc"
   },
-  "ENG 241H": {
-    "text": "ENG 112, 114, or 116",
-    "courses": [
-      "ENG 112"
-    ],
-    "source": "gcc"
-  },
   "ENG 243": {
     "text": "ENG 112, 114, or 116",
     "courses": [
@@ -5770,6 +5725,13 @@
     "courses": [
       "ENG 215"
     ]
+  },
+  "ENG 248": {
+    "text": "ENG 112, 114, or 116",
+    "courses": [
+      "ENG 112"
+    ],
+    "source": "gcc"
   },
   "ENG 255": {
     "text": "ENG 215",
@@ -6718,10 +6680,11 @@
     "source": "gcc"
   },
   "GEO 109": {
-    "text": "ENG 090 and ENG 094, or satisfactory placement.",
+    "text": "ENG 090 and ENG 094, or satisfactory placement.Recomm: A grade of C- or better in MAT 107 or satisfactory placement",
     "courses": [
       "ENG 090",
-      "ENG 094"
+      "ENG 094",
+      "MAT 107"
     ],
     "source": "gcc"
   },
@@ -7050,15 +7013,6 @@
     ],
     "source": "gcc"
   },
-  "HIS 221": {
-    "text": "ENG 101; Recomm: HIS 105 or HIS 106",
-    "courses": [
-      "ENG 101",
-      "HIS 105",
-      "HIS 106"
-    ],
-    "source": "gcc"
-  },
   "HIS 231": {
     "text": "ENG 111 (min C)",
     "courses": [
@@ -7159,7 +7113,7 @@
     "source": "gcc"
   },
   "HON 203": {
-    "text": "ENG 101; Any 100-level Humanities and Fine Arts general education elective",
+    "text": "ENG 101; Any 100-level Humanities and Fine arts general education elective",
     "courses": [
       "ENG 101"
     ],
@@ -7441,7 +7395,7 @@
     "source": "gcc"
   },
   "HSV 172": {
-    "text": "HSV 115 or concurrent enrollment in HSV 115; HSV 107or concurrent enrollment in HSV 107; HSV 168 or concurrent enrollment in HSV 168, PSY 101 or concurrent enrollment in PSY 101; must be an Addiction Studies Certificate major or a Liberal Arts/Human Services Option major and have permission of the Human Services Program coordinator.",
+    "text": "HSV 115 or concurrent enrollment in HSV 115; HSV 107 or concurrent enrollment in HSV 107; HSV 168 or concurrent enrollment in HSV 168, PSY 101 or concurrent enrollment in PSY 101; must be an Addiction Studies Certificate major or a Liberal Arts/Human Services Option major and have permission of the Human Services Program coordinator.",
     "courses": [
       "HSV 107",
       "HSV 115",
@@ -7565,7 +7519,7 @@
     "source": "gcc"
   },
   "HSV 272": {
-    "text": "HSV 107, HSV 115, HSV 168, HSV 172 with a grade of Cor better, and HSV 215 or concurrent enrollment in HSV 215, must be an Addiction Studies Certificate major or a Liberal Arts Human Services Option major, and permission of the Human Services program coordinator.",
+    "text": "HSV 107, HSV 115, HSV 168, HSV 172 with a grade of C or better, and HSV 215 or concurrent enrollment in HSV 215, must be an Addiction Studies Certificate major or a Liberal Arts Human Services Option major, and permission of the Human Services program coordinator.",
     "courses": [
       "HSV 107",
       "HSV 115",
@@ -8667,6 +8621,13 @@
     ],
     "source": "gcc"
   },
+  "MAC 120": {
+    "text": "MOM 110 or concurrent enrollment in MOM 110 or permission of Instructor.",
+    "courses": [
+      "MOM 110"
+    ],
+    "source": "gcc"
+  },
   "MAC 271": {
     "text": "MAC 101, MAC 103, MAC 105, MAC 111, MAC 113, MAC 114, MAC 120; and MOM 110 or concurrent enrollment in MOM 110; and one of the following with a C or better within the last 5 years: MAC 112 or BIO 194 or BIO 215 & BIO 216 (BIO 196); and permission of Program Director.",
     "courses": [
@@ -8862,6 +8823,14 @@
       "MAT 028C"
     ]
   },
+  "MAT 107": {
+    "text": "C- or higher in MAT 096 or MAT 120 or satisfactory placement into MAT 107; Placement tests are used only for initial course placement; see catalog for details",
+    "courses": [
+      "MAT 096",
+      "MAT 120"
+    ],
+    "source": "gcc"
+  },
   "MAT 107H": {
     "text": "MAT 096 or MAT 120 or satisfactory placement or concurrent enrollment in MAT 003;Placement tests are used only for initial course placement; see catalog for details.Recomm: Consultation with an advisor to determine appropriate math placement.",
     "courses": [
@@ -8935,6 +8904,16 @@
       "HUD 138",
       "MAT 003",
       "MAT 095"
+    ],
+    "source": "gcc"
+  },
+  "MAT 120D": {
+    "text": "C- or higher in HUD 138 or in MAT 095, or satisfactory placement into MAT 120; or satisfactory placement into HUD 138 and concurrent enrollment in MAT 003. Placement tests are used only for initial course placement; see catalog for details. Recomm: Consultation with an advisor to determine appropriate placement.",
+    "courses": [
+      "HUD 138",
+      "MAT 003",
+      "MAT 095",
+      "MAT 120"
     ],
     "source": "gcc"
   },
@@ -9139,7 +9118,7 @@
     "source": "gcc"
   },
   "MAT 203": {
-    "text": "A grade of C- or better in MAT 202; ENG 090 and ENG094, or satisfactory placement.",
+    "text": "A grade of C- or better in MAT 202; ENG 090 and ENG 094, or satisfactory placement.",
     "courses": [
       "ENG 090",
       "ENG 094",
@@ -9187,6 +9166,13 @@
     "text": "MAT 201 and MAT 202 (or concurrent enrollment in MAT202)",
     "courses": [
       "MAT 201",
+      "MAT 202"
+    ],
+    "source": "gcc"
+  },
+  "MAT 213": {
+    "text": "MAT 202",
+    "courses": [
       "MAT 202"
     ],
     "source": "gcc"
@@ -10104,6 +10090,11 @@
       "ELL 101"
     ]
   },
+  "MUS 138": {
+    "text": "LCMS or MRP majors only or permission of instructor",
+    "courses": [],
+    "source": "gcc"
+  },
   "MUS 139": {
     "text": "Permission of instructor or Program Coordinator; basic instrumental or vocal proficiency; the ability to read and play chord changes",
     "courses": [],
@@ -10446,6 +10437,16 @@
       "NUR 101C"
     ]
   },
+  "NUR 101A": {
+    "text": "Either ENG 101, or concurrent enrollment in ENG 101. Either a grade of C+ or better in BIO 215 within the last 5 years, or concurrent enrollment in BIO 215, or a grade of B or better in BIO 194 within the last 5 years. Either a grade of C or better in PSY 101 or concurrent enrollment in PSY 101. This course is limited to AD Nursing majors only.",
+    "courses": [
+      "BIO 194",
+      "BIO 215",
+      "ENG 101",
+      "PSY 101"
+    ],
+    "source": "gcc"
+  },
   "NUR 101C": {
     "text": "NUR 101",
     "courses": [
@@ -10478,7 +10479,7 @@
     ]
   },
   "NUR 103A": {
-    "text": "ENG 101 with a C or better.  HUD 138 or MAT 095 equivalent or a higher level math course with a C+ grade or better within the last seven (7) years of program start date.  Concurrent enrollment in either BIO 194 or BIO 216 or a C or better in BIO 194 taken within the last seven (7) years; or a C or better in BIO 215 and BIO 216 within the last seven (7) years.  Concurrent enrollment in PSY 101 or a C or better in PSY 101 within the last seven (7) years.  This course is limited to Practical Nursing majors only.",
+    "text": "ENG 101 with a C or better.  HUD 138 or MAT 095 equivalent or a higher level math course with a C+ grade or better within the last seven (7) years of program start date.  Concurrent enrollment in either BIO 194 or BIO 216 or a C or better in BIO 194 taken within the last seven (7) years; or a C or better in BIO 215 and BIO 216 within the last seven (7) years.  Concurrent enrollment in PSY 101 or a C or better in PSY 101 within the last seven (7) years.  This course is limited to Practical Nursing majors only.Recomm:  PSY 217 with a C or better.",
     "courses": [
       "BIO 194",
       "BIO 215",
@@ -10486,7 +10487,8 @@
       "ENG 101",
       "HUD 138",
       "MAT 095",
-      "PSY 101"
+      "PSY 101",
+      "PSY 217"
     ],
     "source": "gcc"
   },
@@ -10533,13 +10535,14 @@
     ],
     "source": "gcc"
   },
-  "NUR 106A": {
-    "text": "Either components of NUR 101, namely, NUR 101A (with a grade of C+ or better) and NUR 101C, or the single course NUR 111, or concurrent enrollment in NUR 111; Either a grade of C+ or better in BIO 216 within the last 5 years or concurrent enrollment in BIO 216; Either a grade of C or better in SOC 101 or concurrent enrollment in SOC 101;Either a grade of C or better in PSY 217 or concurrent enrollment in PSY 217. This course is limited to AD Nursing majors only.",
+  "NUR 106C": {
+    "text": "Either both components of NUR 101, namely, NUR 101A (with a grade of C+ or better) and NUR 101C, or the single course NUR 111, or concurrent enrollment in NUR 111. Either a grade of C+ or better in BIO 216 within the last 5 years or concurrent enrollment in BIO 216; Either a grade of C or better in SOC 101 or concurrent enrollment in SOC 101. Either a grade of C or better in PSY 217 or concurrent enrollment in PSY 217. Concurrent enrollment in NUR 106A.This course is limited to AD Nursing majors only.",
     "courses": [
       "BIO 216",
       "NUR 101",
       "NUR 101A",
       "NUR 101C",
+      "NUR 106A",
       "NUR 111",
       "PSY 217",
       "SOC 101"
@@ -10564,13 +10567,11 @@
     "source": "gcc"
   },
   "NUR 108A": {
-    "text": "Either both components of NUR 101, namely, NUR 101 A(with a grade of C+ or better) and NUR 101C,  or the singlecourse NUR 111, or concurrent enrollment in NUR 111; Eithera grade of C+ or better in BIO 216 with in the last 5 yearsor concurrent enrollment in BIO 216; Either a grade of C orbetter in SOC 101 or concurrent enrollment in SOC 101;Either a grade of C or better in PSY 217 or concurrentenrollment in PSY 217. Thiscourse is limited to AD Nursing majors only.Recomm: Concurrent enrollment in NUR 106A and NUR 106C.",
+    "text": "Either both components of NUR 101, namely, NUR 101 A (with a grade of C+ or better) and NUR 101C,  or the single course NUR 111, or concurrent enrollment in NUR 111; Either a grade of C+ or better in BIO 216 with in the last 5 years or concurrent enrollment in BIO 216; Either a grade of C or better in SOC 101 or concurrent enrollment in SOC 101. Either a grade of C or better in PSY 217 or concurrent enrollment in PSY 217. This course is limited to AD Nursing majors only.",
     "courses": [
       "BIO 216",
       "NUR 101",
       "NUR 101C",
-      "NUR 106A",
-      "NUR 106C",
       "NUR 111",
       "PSY 217",
       "SOC 101"
@@ -10578,14 +10579,12 @@
     "source": "gcc"
   },
   "NUR 108C": {
-    "text": "Either both components of NUR 101, namely, NUR 101A (with a grade of C+ or better) and NUR 101C, or the singlecourse NUR 111, or concurrent enrollment in NUR 111; Eithera grade of C+ or better in BIO 216 within the last 5 yearsor concurrent enrollment in BIO 216; Either a grade of C orbetter in SOC 101 or concurrent enrollment in SOC 101;Either a grade of C or better in PSY 217 or concurrentin PSY 217. Concurrent enrollment in NUR 108A. This courseis limited to AD Nursing majors only.Recomm: Concurrent enrollment in NUR 106A and NUR 106C",
+    "text": "Either both components of NUR 101, namely, NUR 101A (with a grade of C+ or better) and NUR 101C, or the single course NUR 111, or concurrent enrollment in NUR 111; Either a grade of C+ or better in BIO 216 within the last 5 years or concurrent enrollment in BIO 216; Either a grade of C or better in SOC 101 or concurrent enrollment in SOC 101;Either a grade of C or better in PSY 217 or concurrent in PSY 217. Concurrent enrollment in NUR 108A. This course is limited to AD Nursing majors only.",
     "courses": [
       "BIO 216",
       "NUR 101",
       "NUR 101A",
       "NUR 101C",
-      "NUR 106A",
-      "NUR 106C",
       "NUR 108A",
       "NUR 111",
       "PSY 217",
@@ -10726,20 +10725,6 @@
       "SOC 105"
     ]
   },
-  "NUR 201A": {
-    "text": "NUR 106A (NUR 106) with a grade of C+ or better and successful completion of NUR 106C. NUR 108A (NUR 108) with a grade of C+ or better and successful completion of NUR108C. For students entering the ADN bridge program: NUR 112(which substitutes for the NUR 106 and NUR 108 requirement).For all students: either a grade of C+ or better in BIO 205or concurrent enrollment in BIO 205. This course is limited to AD Nursing majors only.",
-    "courses": [
-      "BIO 205",
-      "NUR 106",
-      "NUR 106A",
-      "NUR 106C",
-      "NUR 108",
-      "NUR 108A",
-      "NUR 108C",
-      "NUR 112"
-    ],
-    "source": "gcc"
-  },
   "NUR 201C": {
     "text": "NUR 201",
     "courses": [
@@ -10767,21 +10752,6 @@
       "BIO 207"
     ]
   },
-  "NUR 202A": {
-    "text": "NUR 201A (NUR 201) with a grade of C+ or better and successful completion of NUR 201C. NUR 203A (NUR 203) with a grade of C+ or better and successful completion of NUR203C.Either a grade of C or better in one of the following: ENG 112, ENG114, ENG 116 or concurrent enrollment in ENG 112, ENG114, ENG 116; Either a grade of C or better in one 3-4credit course from the list of Humanities and Fine Arts General Education electives or concurrent enrollment in one 3-4 credit course from the list of Humanities and Fine Arts General Education electives .This course is limited to AD Nursing majors only.",
-    "courses": [
-      "ENG 112",
-      "ENG 114",
-      "ENG 116",
-      "NUR 201",
-      "NUR 201A",
-      "NUR 201C",
-      "NUR 203",
-      "NUR 203A",
-      "NUR 203C"
-    ],
-    "source": "gcc"
-  },
   "NUR 202C": {
     "text": "NUR 202",
     "courses": [
@@ -10798,7 +10768,7 @@
     "source": "middlesex"
   },
   "NUR 203A": {
-    "text": "NUR 106A (NUR 106) with a grade of C+ or better andsuccessful completion of NUR 106C. NUR 108A (NUR 108) with agrade of C+ or better and successful completion of NUR 108C.For students entering the ADN bridge program: NUR 112 (whichsubstitutes for the NUR 106 and NUR 108 requirement). Forall students: either a grade of C+ or better in BIO 205 orconcurrent enrollment in BIO 205. This course is limited toAD Nursing majors only.Recomm: Concurrent enrollment in NUR 201A and NUR 201C.",
+    "text": "NUR 106A (NUR 106) with a grade of C+ or better and successful completion of NUR 106C. NUR 108A (NUR 108) with a grade of C+ or better and successful completion of NUR 108C.For students entering the ADN bridge program: NUR 112 (which substitutes for the NUR 106 and NUR 108 requirement). For all students: either a grade of C+ or better in BIO 205 or concurrent enrollment in BIO 205. This course is limited to AD Nursing majors only.",
     "courses": [
       "BIO 205",
       "NUR 106",
@@ -10807,14 +10777,12 @@
       "NUR 108",
       "NUR 108A",
       "NUR 108C",
-      "NUR 112",
-      "NUR 201A",
-      "NUR 201C"
+      "NUR 112"
     ],
     "source": "gcc"
   },
   "NUR 203C": {
-    "text": "NUR 106A (NUR 106) with a grade of C+ or better andsuccessful completion of NUR 106C. NUR 108A (NUR 108) with agrade of C+ or better and successful completion of NUR 108C.For students entering the ADN bridge program: NUR 112 (whichsubstitutes for the NUR 106 and NUR 108 requirement). Forall students: either a grade of C+ or better in BIO 205 orconcurrent enrollment in BIO 205. Concurrent enrollment inNUR 203A. This course is limited to AD Nursing majors only.Recomm: Concurrent enrollment in NUR 201A and NUR 201C.",
+    "text": "NUR 106A (NUR 106) with a grade of C+ or better and successful completion of NUR 106C. NUR 108A (NUR 108) with a grade of C+ or better and successful completion of NUR 108C.For students entering the ADN bridge program: NUR 112 (which substitutes for the NUR 106 and NUR 108 requirement). For all students: either a grade of C+ or better in BIO 205 or concurrent enrollment in BIO 205. Concurrent enrollment in NUR 203A. This course is limited to AD Nursing majors only.",
     "courses": [
       "BIO 205",
       "NUR 106",
@@ -10824,8 +10792,7 @@
       "NUR 108A",
       "NUR 108C",
       "NUR 112",
-      "NUR 201A",
-      "NUR 201C"
+      "NUR 203A"
     ],
     "source": "gcc"
   },
@@ -10985,7 +10952,7 @@
     "source": "gcc"
   },
   "OLP 214": {
-    "text": "OLP 111 and  OLP 114; or permission of ADE/OLP Dept. Chair.",
+    "text": "OLP 111 and  OLP 114; or permission of ADE/OLP Dept. Chair. Recomm: Wilderness First Responder and/or Outdoor Emergency Care certification preferred.",
     "courses": [
       "OLP 111",
       "OLP 114"
@@ -12549,6 +12516,14 @@
       "SCI 114"
     ]
   },
+  "SCI 117": {
+    "text": "ENG 090 and ENG 094, or satisfactory placement",
+    "courses": [
+      "ENG 090",
+      "ENG 094"
+    ],
+    "source": "gcc"
+  },
   "SCI 121": {
     "text": "Eligible for ENG 101; and eligible for MAT 080, Math Module 70 or 80",
     "courses": [
@@ -12652,7 +12627,20 @@
     "courses": [],
     "source": "gcc"
   },
+  "SGT 120": {
+    "text": "SGT majors only",
+    "courses": [],
+    "source": "gcc"
+  },
   "SGT 122": {
+    "text": "SGT 101, SGT 120, SGT majors only",
+    "courses": [
+      "SGT 101",
+      "SGT 120"
+    ],
+    "source": "gcc"
+  },
+  "SGT 124": {
     "text": "SGT 101, SGT 120, SGT majors only",
     "courses": [
       "SGT 101",
@@ -12684,6 +12672,26 @@
       "SGT 210",
       "SGT 221",
       "SGT 223"
+    ],
+    "source": "gcc"
+  },
+  "SGT 221": {
+    "text": "SGT 201, SGT 210; concurrent enrollment in SGT 220 and concurrent enrollment in SGT 223; SGT majors only",
+    "courses": [
+      "SGT 201",
+      "SGT 210",
+      "SGT 220",
+      "SGT 223"
+    ],
+    "source": "gcc"
+  },
+  "SGT 223": {
+    "text": "SGT 201, SGT 210; concurrent enrollment in SGT 220 and concurrent enrollment in SGT 221; SGT majors only",
+    "courses": [
+      "SGT 201",
+      "SGT 210",
+      "SGT 220",
+      "SGT 221"
     ],
     "source": "gcc"
   },
@@ -13509,6 +13517,11 @@
     ],
     "source": "middlesex"
   },
+  "TSW 027": {
+    "text": "Experience with CAD or permission of instructor (call 413-775-1606). Course cost: $425 TSW 027-7: (Location: Smith Vocational High School) M, 6:00-9:00 p.m., 1/31-4/11(no class 2/21), 10 wks.",
+    "courses": [],
+    "source": "gcc"
+  },
   "VEA 182": {
     "text": "VET 110 (min C) or VET 110 (min T)",
     "courses": [
@@ -13792,28 +13805,11 @@
     ],
     "source": "gcc"
   },
-  "gcc:ART 131": {
-    "text": "ENG 094 or concurrent enrollment or satisfactory placement.Recomm: ENG 090 or satisfactory placement",
-    "courses": [
-      "ENG 090",
-      "ENG 094"
-    ],
-    "source": "gcc"
-  },
   "gcc:ART 132": {
     "text": "ART 121 and ART 131",
     "courses": [
       "ART 121",
       "ART 131"
-    ],
-    "source": "gcc"
-  },
-  "gcc:ART 151": {
-    "text": "ENG 094 or satisfactory placementRecomm: ART 121 and ENG 090 or satisfactory placement",
-    "courses": [
-      "ART 121",
-      "ENG 090",
-      "ENG 094"
     ],
     "source": "gcc"
   },
@@ -13887,10 +13883,25 @@
     ],
     "source": "gcc"
   },
+  "gcc:CRJ 109": {
+    "text": "CRJ 101 or permission of instructor",
+    "courses": [
+      "CRJ 101"
+    ],
+    "source": "gcc"
+  },
   "gcc:CRJ 110": {
     "text": "CRJ 109 or permission of instructor",
     "courses": [
       "CRJ 109"
+    ],
+    "source": "gcc"
+  },
+  "gcc:CRJ 121": {
+    "text": "ENG 090 and ENG 094, or satisfactory placement",
+    "courses": [
+      "ENG 090",
+      "ENG 094"
     ],
     "source": "gcc"
   },
@@ -13933,14 +13944,6 @@
     ],
     "source": "gcc"
   },
-  "gcc:ENG 101": {
-    "text": "ENG 090 and ENG 094, or satisfactory placement",
-    "courses": [
-      "ENG 090",
-      "ENG 094"
-    ],
-    "source": "gcc"
-  },
   "gcc:ENG 112": {
     "text": "ENG 101",
     "courses": [
@@ -13963,13 +13966,6 @@
     "source": "gcc"
   },
   "gcc:ENG 205": {
-    "text": "ENG 112, 114, or 116",
-    "courses": [
-      "ENG 112"
-    ],
-    "source": "gcc"
-  },
-  "gcc:ENG 247": {
     "text": "ENG 112, 114, or 116",
     "courses": [
       "ENG 112"
@@ -14047,6 +14043,11 @@
     ],
     "source": "gcc"
   },
+  "gcc:MUS 151": {
+    "text": "Permission of instructor or Department Chair; basic instrumental or vocal proficiency; the ability to read and play chord changes.",
+    "courses": [],
+    "source": "gcc"
+  },
   "gcc:MUS 208": {
     "text": "MUS 103 or permission of instructor; basic music reading skills; basic instrumental proficiency",
     "courses": [
@@ -14093,8 +14094,21 @@
     ],
     "source": "gcc"
   },
+  "gcc:NUR 105": {
+    "text": "NUR 103A (NUR 103) with a grade of C or better and successful completion of NUR 103C, BIO 194 OR BIO 215/BIO 216 with a C or better within the last seven (7) years,; PSY 101 with a C or better within the last seven (7) years",
+    "courses": [
+      "BIO 194",
+      "BIO 215",
+      "BIO 216",
+      "NUR 103",
+      "NUR 103A",
+      "NUR 103C",
+      "PSY 101"
+    ],
+    "source": "gcc"
+  },
   "gcc:NUR 201C": {
-    "text": "NUR 106A (NUR 106) with a grade of C+ or better andsuccessful completion of NUR 106C. NUR 108A (NUR 108)  witha grade of C+ or better and successful completion of NUR108C. For students entering the ADN bridge program: NUR 112(which substitutes for the NUR 106 and NUR 108 requirement).For all students: either a grade of C+ or better in BIO 205or concurrent enrollment in BIO 205. Concurrent enrollmentin NUR 201A. This course is limited to AD Nursing majorsonly.Recomm: Concurrent enrollment in NUR 203A and NUR 203C",
+    "text": "NUR 106A (NUR 106) with a grade of C+ or better and successful completion of NUR 106C. NUR 108A (NUR 108) with a grade of C+ or better and successful completion of NUR108C. For students entering the ADN bridge program: NUR 112 (which substitutes for the NUR 106 and NUR 108 requirement). For all students: either a grade of C+ or better in BIO 205 or concurrent enrollment in BIO 205. Concurrent enrollment in NUR 201A. This course is limited to AD Nursing majors only.",
     "courses": [
       "BIO 205",
       "NUR 106",
@@ -14104,14 +14118,28 @@
       "NUR 108A",
       "NUR 108C",
       "NUR 112",
+      "NUR 201A"
+    ],
+    "source": "gcc"
+  },
+  "gcc:NUR 202C": {
+    "text": "NUR 201A (NUR 201) with a grade of C+ or better and successful completion of NUR 201C. NUR 203A (NUR 203) with a grade of C+ or better and successful completion of NUR 203C.Either a grade of C or better in one of the following: ENG112, ENG 114, or ENG 116 or concurrent enrollment in ENG112, ENG 114, or ENG 116; Either a grade of C or better in one 3-4 credit course from the list of Humanities and Fine Arts General Education electives or concurrent enrollment in one 3-4 credit course from the list of Humanities and Fine Arts General Education electives. Concurrent enrollment in NUR 202A. This course is limited to AD Nursing majors only.",
+    "courses": [
+      "ENG 112",
+      "ENG 114",
+      "ENG 116",
+      "NUR 201",
       "NUR 201A",
+      "NUR 201C",
+      "NUR 202A",
+      "NUR 203",
       "NUR 203A",
       "NUR 203C"
     ],
     "source": "gcc"
   },
-  "gcc:NUR 202C": {
-    "text": "NUR 201A (NUR 201) with a grade of C+ or better andsuccessful completion of NUR 201C. NUR 203A (NUR 203) with agrade of C+ or better and successful completion of NUR 203C.Either a grade of C or better in one of the following: ENG112, ENG 114, or ENG 116 or concurrent enrollment in ENG112, ENG 114, or ENG 116; Either a grade of C or better inone 3-4 credit course from the list of Humanities and FineArts General Education electives or concurrent enrollment inone 3-4 credit course from the list of Humanities and FineArts General Education electives. Concurrent enrollment inNUR 202A. This course is limited to AD Nursing majors only.Recomm: Concurrent enrollment in NUR 205",
+  "gcc:NUR 205": {
+    "text": "NUR 201A (NUR 201) with a grade of C+ or better and successful completion of NUR 201C. NUR 203A (NUR 203) with a grade of C+ or better and successful completion of NUR 203C.Either a grade of C or better in one of the following: ENG112, ENG 114, ENG 116 or concurrent enrollment in ENG 112,ENG 114, or ENG 116; Either a grade of C or better in one 3-4 credit course from the list of Humanities and Fine Arts General Education electives or concurrent enrollment in one3-4 credit course from the list of Humanities and Fine Arts General Education electives. This course is limited to AD Nursing majors only.",
     "courses": [
       "ENG 112",
       "ENG 114",
@@ -14121,8 +14149,7 @@
       "NUR 201C",
       "NUR 203",
       "NUR 203A",
-      "NUR 203C",
-      "NUR 205"
+      "NUR 203C"
     ],
     "source": "gcc"
   },
